@@ -186,6 +186,35 @@ export function countryDomainImage(code: string, domain: string): string {
   return `${basePath}/images/${code.toUpperCase()}${suffix}.jpg`;
 }
 
+const KEY_IMAGES: Record<string, string> = {
+  "food.spice": "key-spice",
+  "food.staple": "key-staple",
+  "food.street": "key-street",
+  "food.drink": "key-drink",
+  "places.season": "key-season",
+  "places.daytrip": "key-daytrip",
+  "culture.greeting": "key-greeting",
+  "travel.currency": "key-currency",
+  "travel.english": "key-english",
+  "travel.tipping": "key-tipping",
+  "travel.connect": "key-connect",
+};
+
+export function factImage(code: string, domain: string, key: string): string {
+  const special = KEY_IMAGES[`${domain}.${key}`];
+  if (special) {
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+    return `${basePath}/images/${special}.jpg`;
+  }
+  if (domain === "places" && key === "heritage") {
+    return countryDomainImage(code, "culture");
+  }
+  if (domain === "places" && key === "city") {
+    return countryDomainImage(code, "travel");
+  }
+  return countryDomainImage(code, domain);
+}
+
 /* ------------------------------------------------------------------ */
 /* Themes and comparable rows                                          */
 /* ------------------------------------------------------------------ */

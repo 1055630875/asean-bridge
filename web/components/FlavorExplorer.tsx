@@ -11,6 +11,7 @@ export type FlavorRow = {
   label: string;
   value: string;
   kind: "text" | "score";
+  image: string;
   asOf: string;
   sourceIssuer: string;
   sourceTitle: string;
@@ -44,6 +45,48 @@ const COPY = {
       travel: (v: string, c: string, intro: string) =>
         `落地后最先会用到的信息：${v}。${intro}`,
     } as Record<string, (v: string, c: string, intro: string) => string>,
+    key: {
+      "food.signature": (v, c) =>
+        `「${v}」是 ${c} 最常被点名的组合。先按原味吃，再决定要不要加辣。`,
+      "food.spice": (v) =>
+        `辣度 ${v}。这里的辣通常和酸、甜、咸一起出现，不是单纯比谁更辣。`,
+      "food.staple": (v) =>
+        `主食是 ${v}；它决定这一餐偏米香、面香还是糯香。`,
+      "food.street": (v) =>
+        `街头先找 ${v}。看本地人排队的那一摊，通常比攻略可靠。`,
+      "food.drink": (v) =>
+        `配餐饮品是 ${v}；冰量和甜度都可以先跟摊主说。`,
+      "places.landmark": (v) =>
+        `先看 ${v}。把它放在行程第一天，后面的城市会更容易读懂。`,
+      "places.heritage": (v) =>
+        `${v} 不是打卡点，而是这个国家讲述自己历史的方式；留出慢慢走的时间。`,
+      "places.season": (v) =>
+        `最适合的季节是 ${v}。旱季意味着路好走，也意味着人更多。`,
+      "places.city": (v) =>
+        `把 ${v} 当作落脚点，而不是中转站；住一晚，城市的节奏才会出来。`,
+      "places.daytrip": (v) =>
+        `一日游推荐 ${v}。早出发，避开正午和旅行团。`,
+      "culture.religion": (v) =>
+        `主要信仰是 ${v}。进庙先看门口告示，着装要求通常写在最显眼的地方。`,
+      "culture.etiquette": (v) =>
+        `记住 ${v}。这些动作比语言更快表达尊重。`,
+      "culture.festival": (v) =>
+        `代表节庆是 ${v}。日期每年会变，出发前再核对一次官方日历。`,
+      "culture.greeting": (v) =>
+        `问候语是 ${v}。先说这一句，再谈别的。`,
+      "culture.dress": (v) =>
+        `着装与禁忌：${v}。带一条围巾或长裤，进宗教场所时最实用。`,
+      "travel.currency": (v) =>
+        `货币是 ${v}。小额现金和电子支付都准备一点，路边摊不一定收卡。`,
+      "travel.english": (v) =>
+        `英语普及度 ${v}。旅游区够用，离开主街就备好翻译和地址截图。`,
+      "travel.tipping": (v) =>
+        `小费习惯：${v}。先看账单是否已含服务费，不要重复给。`,
+      "travel.transport": (v) =>
+        `当地交通：${v}。高峰时段把打车软件和轨道交通一起开着比价。`,
+      "travel.connect": (v) =>
+        `网络与通信：${v}。落地先买本地 SIM 或 eSIM，比漫游稳定。`,
+    } as Record<string, (v: string, c: string) => string>,
   },
   en: {
     hint: "Open any row for an introduction, image and source.",
@@ -61,6 +104,48 @@ const COPY = {
       travel: (v: string, c: string, intro: string) =>
         `The first practical thing you will use on the ground: ${v}. ${intro}`,
     } as Record<string, (v: string, c: string, intro: string) => string>,
+    key: {
+      "food.signature": (v, c) =>
+        `"${v}" is the combination ${c} gets named for. Taste it plain first, then decide if it needs more heat.`,
+      "food.spice": (v) =>
+        `Heat ${v}. Here chili usually works with sour, sweet and salty notes rather than trying to be the hottest.`,
+      "food.staple": (v) =>
+        `The staple is ${v}; it sets whether the meal tastes of rice, noodles or glutinous grain.`,
+      "food.street": (v) =>
+        `Start with ${v} on the street. The stall with locals queuing is usually more reliable than a list.`,
+      "food.drink": (v) =>
+        `The drink to order is ${v}; ask for less ice or less sugar before it is poured.`,
+      "places.landmark": (v) =>
+        `See ${v} first. Put it on day one and the rest of the city becomes easier to read.`,
+      "places.heritage": (v) =>
+        `${v} is not a photo stop but how the country tells its own history; leave time to walk slowly.`,
+      "places.season": (v) =>
+        `The best season is ${v}. Dry weather means easier roads and more people.`,
+      "places.city": (v) =>
+        `Treat ${v} as a place to stay, not just transit; one night lets the rhythm show.`,
+      "places.daytrip": (v) =>
+        `For a day trip, go to ${v}. Leave early and avoid midday tour buses.`,
+      "culture.religion": (v) =>
+        `The main faith is ${v}. Read the sign at the gate, where dress rules are usually stated.`,
+      "culture.etiquette": (v) =>
+        `Remember ${v}. These gestures say respect faster than words.`,
+      "culture.festival": (v) =>
+        `The signature festival is ${v}. Dates move each year, so verify the official calendar before booking.`,
+      "culture.greeting": (v) =>
+        `The greeting is ${v}. Say it first, then continue.`,
+      "culture.dress": (v) =>
+        `Dress and taboos: ${v}. Carry a scarf or long trousers for religious sites.`,
+      "travel.currency": (v) =>
+        `The currency is ${v}. Keep some cash and a card, since street stalls may not accept cards.`,
+      "travel.english": (v) =>
+        `English coverage is ${v}. Fine in tourist areas, so keep translation and address screenshots outside them.`,
+      "travel.tipping": (v) =>
+        `Tipping: ${v}. Check whether service is already on the bill before adding more.`,
+      "travel.transport": (v) =>
+        `Getting around: ${v}. At peak hours compare ride-hailing with rail.`,
+      "travel.connect": (v) =>
+        `Connectivity: ${v}. A local SIM or eSIM on arrival is steadier than roaming.`,
+    } as Record<string, (v: string, c: string) => string>,
   },
   id: {
     hint: "Buka baris mana pun untuk melihat penjelasan, gambar, dan sumber.",
@@ -78,6 +163,48 @@ const COPY = {
       travel: (v: string, c: string, intro: string) =>
         `Informasi praktis pertama yang akan dipakai: ${v}. ${intro}`,
     } as Record<string, (v: string, c: string, intro: string) => string>,
+    key: {
+      "food.signature": (v, c) =>
+        `"${v}" adalah kombinasi yang paling sering disebut untuk ${c}. Coba dulu tanpa tambahan, baru putuskan perlu lebih pedas atau tidak.`,
+      "food.spice": (v) =>
+        `Tingkat pedas ${v}. Di sini cabai biasanya berpadu dengan asam, manis dan asin, bukan sekadar mencari yang paling pedas.`,
+      "food.staple": (v) =>
+        `Makanan pokoknya ${v}; ini menentukan apakah hidangan terasa beras, mi atau ketan.`,
+      "food.street": (v) =>
+        `Mulai dari ${v} di jalan. Warung yang ramai oleh warga lokal biasanya lebih bisa dipegang daripada daftar daring.`,
+      "food.drink": (v) =>
+        `Minuman pendampingnya ${v}; minta es atau gula dikurangi sebelum dituang.`,
+      "places.landmark": (v) =>
+        `Lihat ${v} lebih dulu. Taruh di hari pertama agar kota selebihnya lebih mudah dibaca.`,
+      "places.heritage": (v) =>
+        `${v} bukan sekadar spot foto, tetapi cara negara ini bercerita tentang sejarahnya; sisakan waktu untuk berjalan pelan.`,
+      "places.season": (v) =>
+        `Musim terbaiknya ${v}. Cuaca kering berarti jalan lebih mudah dan wisatawan lebih ramai.`,
+      "places.city": (v) =>
+        `Jadikan ${v} tempat menginap, bukan hanya transit; satu malam cukup untuk merasakan ritmenya.`,
+      "places.daytrip": (v) =>
+        `Untuk perjalanan sehari, pilih ${v}. Berangkat pagi dan hindari bus tur tengah hari.`,
+      "culture.religion": (v) =>
+        `Agama utamanya ${v}. Baca papan di pintu masuk, aturan berpakaian biasanya tertulis di sana.`,
+      "culture.etiquette": (v) =>
+        `Ingat ${v}. Gerakan ini lebih cepat menyampaikan hormat daripada kata-kata.`,
+      "culture.festival": (v) =>
+        `Festival utamanya ${v}. Tanggalnya berubah tiap tahun, jadi cek kalender resmi sebelum memesan.`,
+      "culture.greeting": (v) =>
+        `Sapaanannya ${v}. Ucapkan dulu, baru lanjut.`,
+      "culture.dress": (v) =>
+        `Pakaian dan pantangan: ${v}. Bawa selendang atau celana panjang untuk tempat ibadah.`,
+      "travel.currency": (v) =>
+        `Mata uangnya ${v}. Siapkan uang tunai kecil dan kartu, karena lapak jalanan belum tentu menerima kartu.`,
+      "travel.english": (v) =>
+        `Penggunaan bahasa Inggris ${v}. Cukup di area wisata, jadi simpan terjemahan dan tangkapan alamat untuk area lain.`,
+      "travel.tipping": (v) =>
+        `Kebiasaan tip: ${v}. Periksa apakah service charge sudah masuk sebelum menambah.`,
+      "travel.transport": (v) =>
+        `Transportasi lokal: ${v}. Saat jam sibuk bandingkan aplikasi transportasi dengan kereta.`,
+      "travel.connect": (v) =>
+        `Konektivitas: ${v}. SIM lokal atau eSIM saat tiba lebih stabil daripada roaming.`,
+    } as Record<string, (v: string, c: string) => string>,
   },
 };
 
@@ -86,14 +213,12 @@ export function FlavorExplorer({
   countryName,
   intro,
   image,
-  domainImages,
   domains,
 }: {
   lang: Lang;
   countryName: string;
   intro: string;
   image: string;
-  domainImages: Record<string, string>;
   domains: FlavorDomain[];
 }) {
   const [active, setActive] = useState<Active | null>(null);
@@ -178,8 +303,8 @@ export function FlavorExplorer({
             </button>
 
             <img
-              src={domainImages[active.domainCode] ?? image}
-              alt={`${countryName} · ${active.domain}`}
+              src={active.image || image}
+              alt={`${countryName} · ${active.label}`}
               className="aspect-[3/2] w-full border-b border-line object-cover"
             />
 
@@ -200,11 +325,16 @@ export function FlavorExplorer({
                 {active.value}
               </p>
               <p className="mt-3 text-[13px] leading-relaxed text-ink-soft">
-                {c.desc[active.domainCode]?.(
+                {c.key[`${active.domainCode}.${active.key}`]?.(
                   active.value,
                   countryName,
-                  intro,
-                ) ?? intro}
+                ) ??
+                  c.desc[active.domainCode]?.(
+                    active.value,
+                    countryName,
+                    intro,
+                  ) ??
+                  intro}
               </p>
 
               <div className="mt-5 border-t border-line pt-3">

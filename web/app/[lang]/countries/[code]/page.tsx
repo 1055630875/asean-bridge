@@ -12,8 +12,8 @@ import {
   COUNTRIES,
   DOMAINS,
   FACTS,
-  countryDomainImage,
   countryImage,
+  factImage,
   factsFor,
   getCountry,
   getFact,
@@ -93,6 +93,7 @@ export default async function CountryPage({
         label: row.label[lang],
         value: fact.value[lang],
         kind: row.kind,
+        image: factImage(country.code, domain.code, row.key),
         asOf: fact.asOf,
         sourceIssuer: source?.issuer ?? "",
         sourceTitle: source ? source.title[lang] : "",
@@ -100,13 +101,6 @@ export default async function CountryPage({
       };
     }),
   }));
-
-  const domainImages = Object.fromEntries(
-    DOMAINS.map((domain) => [
-      domain.code,
-      countryDomainImage(country.code, domain.code),
-    ]),
-  );
 
   const stats = [
     {
@@ -343,7 +337,6 @@ export default async function CountryPage({
                 countryName={country.name[lang]}
                 intro={country.blurb[lang]}
                 image={countryImage(country.code)}
-                domainImages={domainImages}
                 domains={flavorDomains}
               />
             </div>

@@ -27,6 +27,26 @@
 
 例如 `TH-food.jpg` 是泰式炒河粉，`TH-culture.jpg` 是泼水节，`TH-travel.jpg` 是突突车。它们与 `docs/` 一起发布，弹窗按当前主题选择。
 
+## 行级细节图
+
+风味速查的「辣度 / 主食 / 街头 / 饮品 / 季节 / 一日游 / 问候 / 货币 / 英语 / 小费 / 网络」另有 11 张细节图，按行类型匹配：
+
+| 文件 | 画面 | 来源 |
+|---|---|---|
+| `key-spice.jpg` | 红辣椒 | [Pixabay 1446963](https://pixabay.com/photos/chilli-peppers-red-chilli-1446963/) |
+| `key-staple.jpg` | 米饭 | [Pixabay 8737322](https://pixabay.com/photos/zoni-japanese-food-dish-new-year-8737322/) |
+| `key-street.jpg` | 街头摊 | [Pixabay 7296956](https://pixabay.com/photos/market-food-street-market-vendor-7296956/) |
+| `key-drink.jpg` | 冰茶 | [Pixabay 5416081](https://pixabay.com/photos/iced-tea-drink-glass-cold-lemon-5416081/) |
+| `key-season.jpg` | 雨天 | [Unsplash](https://images.unsplash.com/photo-1519692933481-e162a57d6721) |
+| `key-daytrip.jpg` | 公路 | [Unsplash](https://images.unsplash.com/photo-1500530855697-b586d89ba3ee) |
+| `key-greeting.jpg` | 握手 | [Unsplash](https://images.unsplash.com/photo-1521791136064-7986c2920216) |
+| `key-currency.jpg` | 纸币 | [Unsplash](https://images.unsplash.com/photo-1580519542036-c47de6196ba5) |
+| `key-english.jpg` | 书本 | [Unsplash](https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8) |
+| `key-tipping.jpg` | 硬币 | [Unsplash](https://images.unsplash.com/photo-1579621970563-ebec7560ff3e) |
+| `key-connect.jpg` | 手机 | [Unsplash](https://images.unsplash.com/photo-1511707171634-5f897ff02aa9) |
+
+Unsplash 图片按 [Unsplash License](https://unsplash.com/license) 使用，仅做裁切压缩。
+
 ## 替换图片
 
 1. 准备 3:2 横图，建议 1280×853 或更大。
