@@ -29,7 +29,7 @@
 
 ## 行级细节图
 
-风味速查的「辣度 / 主食 / 街头 / 饮品 / 季节 / 一日游 / 问候 / 货币 / 英语 / 小费 / 网络」另有 11 张细节图，按行类型匹配：
+风味速查的「辣度 / 主食 / 街头 / 饮品 / 季节 / 一日游 / 问候 / 货币 / 英语 / 小费 / 网络」另有 14 张细节图，按行类型匹配：
 
 | 文件 | 画面 | 来源 |
 |---|---|---|
@@ -44,6 +44,9 @@
 | `key-english.jpg` | 书本 | [Unsplash](https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8) |
 | `key-tipping.jpg` | 硬币 | [Unsplash](https://images.unsplash.com/photo-1579621970563-ebec7560ff3e) |
 | `key-connect.jpg` | 手机 | [Unsplash](https://images.unsplash.com/photo-1511707171634-5f897ff02aa9) |
+| `key-breakfast.jpg` | 早餐 | [Unsplash](https://images.unsplash.com/photo-1533089860892-a7c6f0a88666) |
+| `key-dessert.jpg` | 甜点 | [Unsplash](https://images.unsplash.com/photo-1551024506-0bccd828d307) |
+| `key-dietary.jpg` | 蔬菜与饮食选择 | [Unsplash](https://images.unsplash.com/photo-1490645935967-10de6ba17061) |
 
 Unsplash 图片按 [Unsplash License](https://unsplash.com/license) 使用，仅做裁切压缩。
 

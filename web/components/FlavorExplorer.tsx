@@ -56,6 +56,12 @@ const COPY = {
         `街头先找 ${v}。看本地人排队的那一摊，通常比攻略可靠。`,
       "food.drink": (v) =>
         `配餐饮品是 ${v}；冰量和甜度都可以先跟摊主说。`,
+      "food.breakfast": (v, c) =>
+        `早餐线索：${v}。早市和路边摊通常比酒店餐厅更能看出 ${c} 的早晨。`,
+      "food.dessert": (v) =>
+        `甜点是 ${v}；东南亚的甜常和椰浆、糯米、冰一起出现，不是单纯的糖味。`,
+      "food.dietary": (v) =>
+        `点单前先记住：${v}。把这句话给摊主看，比临时解释更稳。`,
       "places.landmark": (v) =>
         `先看 ${v}。把它放在行程第一天，后面的城市会更容易读懂。`,
       "places.heritage": (v) =>
@@ -115,6 +121,12 @@ const COPY = {
         `Start with ${v} on the street. The stall with locals queuing is usually more reliable than a list.`,
       "food.drink": (v) =>
         `The drink to order is ${v}; ask for less ice or less sugar before it is poured.`,
+      "food.breakfast": (v, c) =>
+        `Breakfast leads with ${v}. The morning market or street stall usually says more about ${c} than the hotel dining room.`,
+      "food.dessert": (v) =>
+        `Dessert is ${v}; Southeast Asian sweets often lean on coconut, sticky rice and ice rather than sugar alone.`,
+      "food.dietary": (v) =>
+        `Before ordering, remember: ${v}. Showing this line to the vendor is steadier than improvising.`,
       "places.landmark": (v) =>
         `See ${v} first. Put it on day one and the rest of the city becomes easier to read.`,
       "places.heritage": (v) =>
@@ -174,6 +186,12 @@ const COPY = {
         `Mulai dari ${v} di jalan. Warung yang ramai oleh warga lokal biasanya lebih bisa dipegang daripada daftar daring.`,
       "food.drink": (v) =>
         `Minuman pendampingnya ${v}; minta es atau gula dikurangi sebelum dituang.`,
+      "food.breakfast": (v, c) =>
+        `Petunjuk sarapan: ${v}. Pasar pagi atau warung biasanya lebih menunjukkan pagi di ${c} daripada restoran hotel.`,
+      "food.dessert": (v) =>
+        `Hidangan manisnya ${v}; manisan Asia Tenggara sering bertumpu pada kelapa, ketan, dan es, bukan gula saja.`,
+      "food.dietary": (v) =>
+        `Sebelum memesan, ingat: ${v}. Menunjukkan kalimat ini ke penjual lebih aman daripada menjelaskan mendadak.`,
       "places.landmark": (v) =>
         `Lihat ${v} lebih dulu. Taruh di hari pertama agar kota selebihnya lebih mudah dibaca.`,
       "places.heritage": (v) =>

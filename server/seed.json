@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-19T05:17:53.946Z",
+  "generatedAt": "2026-11-29T15:39:55.514Z",
   "countries": [
     {
       "code": "ID",
@@ -336,6 +336,33 @@
           "zh": "国民饮品",
           "en": "Signature drink",
           "id": "Minuman khas"
+        },
+        "kind": "text"
+      },
+      {
+        "key": "breakfast",
+        "label": {
+          "zh": "早餐",
+          "en": "Breakfast",
+          "id": "Sarapan"
+        },
+        "kind": "text"
+      },
+      {
+        "key": "dessert",
+        "label": {
+          "zh": "甜点",
+          "en": "Dessert",
+          "id": "Hidangan manis"
+        },
+        "kind": "text"
+      },
+      {
+        "key": "dietary",
+        "label": {
+          "zh": "饮食禁忌 / 点单",
+          "en": "Dietary notes",
+          "id": "Catatan diet"
         },
         "kind": "text"
       }
@@ -2313,6 +2340,276 @@
         "id": "Colokan A/C/D; jaringan terbatas"
       },
       "asOf": "2026-10-26",
+      "sourceId": "mm_tourism"
+    },
+    "ID:food:breakfast": {
+      "value": {
+        "zh": "椰浆饭（nasi uduk）、鸡肉粥；清晨路边摊就开",
+        "en": "Nasi uduk, chicken congee; street stalls open early",
+        "id": "Nasi uduk, bubur ayam; warung buka pagi"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "id_tourism"
+    },
+    "ID:food:dessert": {
+      "value": {
+        "zh": "Klepon、炸香蕉、es campur",
+        "en": "Klepon, fried banana, es campur",
+        "id": "Klepon, pisang goreng, es campur"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "id_tourism"
+    },
+    "ID:food:dietary": {
+      "value": {
+        "zh": "穆斯林为主，猪肉少见；巴厘印度教社区可吃到猪肉。点单可说 tanpa babi（不要猪肉）",
+        "en": "Mostly Muslim, pork is uncommon; Bali's Hindu communities serve it. Say “tanpa babi” for no pork.",
+        "id": "Mayoritas Muslim, babi jarang; komunitas Hindu Bali menyajikannya. Bilang “tanpa babi”."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "id_tourism"
+    },
+    "MY:food:breakfast": {
+      "value": {
+        "zh": "椰浆饭、印度煎饼、拉茶",
+        "en": "Nasi lemak, roti canai, teh tarik",
+        "id": "Nasi lemak, roti canai, teh tarik"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "my_tourism"
+    },
+    "MY:food:dessert": {
+      "value": {
+        "zh": "煎蕊、娘惹糕、炸香蕉",
+        "en": "Cendol, nyonya kuih, fried banana",
+        "id": "Cendol, kuih nyonya, pisang goreng"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "my_tourism"
+    },
+    "MY:food:dietary": {
+      "value": {
+        "zh": "清真认证普遍；华人区可见猪肉；点单先看 halal 标识",
+        "en": "Halal certification is common; pork appears in Chinese areas; look for the halal mark.",
+        "id": "Sertifikasi halal umum; babi ada di area Tionghoa; cari tanda halal."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "my_tourism"
+    },
+    "TH:food:breakfast": {
+      "value": {
+        "zh": "泰式粥（jok）、油条、泰式咖啡",
+        "en": "Jok rice porridge, patongo, Thai coffee",
+        "id": "Bubur jok, patongo, kopi Thailand"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "th_tourism"
+    },
+    "TH:food:dessert": {
+      "value": {
+        "zh": "芒果糯米饭、椰浆甜汤、蛋黄球",
+        "en": "Mango sticky rice, ruam mit, thong yot",
+        "id": "Mango sticky rice, ruam mit, thong yot"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "th_tourism"
+    },
+    "TH:food:dietary": {
+      "value": {
+        "zh": "佛教为主，饮食无全国性禁忌；清真标识常见。素食说 kin jay，或 mai sai nam pla（不加鱼露）",
+        "en": "Mostly Buddhist with no national food taboo; halal marks are common. For vegan, say “kin jay” or “mai sai nam pla” (no fish sauce).",
+        "id": "Mayoritas Buddha, tanpa pantangan makanan nasional; tanda halal umum. Untuk vegan, bilang “kin jay” atau “mai sai nam pla” (tanpa kecap ikan)."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "th_tourism"
+    },
+    "VN:food:breakfast": {
+      "value": {
+        "zh": "河粉、越式法棍、炼乳咖啡",
+        "en": "Pho, banh mi, cà phê sữa đá",
+        "id": "Pho, banh mi, kopi susu"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "vn_tourism"
+    },
+    "VN:food:dessert": {
+      "value": {
+        "zh": "越南甜汤（chè）、焦糖布丁",
+        "en": "Chè sweet soups, bánh flan",
+        "id": "Sup manis chè, bánh flan"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "vn_tourism"
+    },
+    "VN:food:dietary": {
+      "value": {
+        "zh": "鱼露（nước mắm）几乎每桌都有；素食说 ăn chay，并确认不加鱼露",
+        "en": "Fish sauce is on almost every table; say “ăn chay” for vegetarian and confirm no fish sauce.",
+        "id": "Kecap ikan hampir selalu ada; bilang “ăn chay” untuk vegetarian dan pastikan tanpa kecap ikan."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "vn_tourism"
+    },
+    "SG:food:breakfast": {
+      "value": {
+        "zh": "咖椰吐司、半熟蛋、咖啡或拉茶",
+        "en": "Kaya toast, soft-boiled eggs, kopi or teh",
+        "id": "Roti kaya, telur setengah matang, kopi atau teh"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "sg_tourism"
+    },
+    "SG:food:dessert": {
+      "value": {
+        "zh": "红豆冰、煎蕊、南洋糕",
+        "en": "Ice kachang, chendol, kueh",
+        "id": "Ice kachang, chendol, kueh"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "sg_tourism"
+    },
+    "SG:food:dietary": {
+      "value": {
+        "zh": "多元饮食：清真、印度教素食、中式猪肉并存；看摊位认证",
+        "en": "Halal, Hindu vegetarian and Chinese pork all coexist; check stall certifications.",
+        "id": "Halal, vegetarian Hindu, dan babi Tionghoa berdampingan; cek sertifikasi lapak."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "sg_tourism"
+    },
+    "PH:food:breakfast": {
+      "value": {
+        "zh": "Tapsilog、pandesal 面包、barako 咖啡",
+        "en": "Tapsilog, pandesal, kapeng barako",
+        "id": "Tapsilog, pandesal, kapeng barako"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "ph_tourism"
+    },
+    "PH:food:dessert": {
+      "value": {
+        "zh": "Halo-halo、leche flan、bibingka",
+        "en": "Halo-halo, leche flan, bibingka",
+        "id": "Halo-halo, leche flan, bibingka"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "ph_tourism"
+    },
+    "PH:food:dietary": {
+      "value": {
+        "zh": "天主教为主，猪肉常见；穆斯林地区有清真选择；素食可说 no meat",
+        "en": "Catholic majority, pork is common; halal options exist in Muslim areas; say “no meat” for vegetarian.",
+        "id": "Mayoritas Katolik, babi umum; ada pilihan halal di area Muslim; bilang “no meat” untuk vegetarian."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "ph_tourism"
+    },
+    "BN:food:breakfast": {
+      "value": {
+        "zh": "Nasi katok、烤糯米包、拉茶",
+        "en": "Nasi katok, pulut panggang, teh tarik",
+        "id": "Nasi katok, pulut panggang, teh tarik"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "bn_tourism"
+    },
+    "BN:food:dessert": {
+      "value": {
+        "zh": "马来糕（kuih）、kelupis、wajid",
+        "en": "Malay kuih, kelupis, wajid",
+        "id": "Kuih Melayu, kelupis, wajid"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "bn_tourism"
+    },
+    "BN:food:dietary": {
+      "value": {
+        "zh": "伊斯兰教为主，清真；猪肉和酒精很少见。点单认 halal 标识",
+        "en": "Predominantly Muslim and halal; pork and alcohol are rare. Look for the halal mark.",
+        "id": "Mayoritas Muslim dan halal; babi dan alkohol jarang. Cari tanda halal."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "bn_tourism"
+    },
+    "KH:food:breakfast": {
+      "value": {
+        "zh": "Kuy teav 米粉汤、num pang 法棍、冰咖啡",
+        "en": "Kuy teav noodle soup, num pang, iced coffee",
+        "id": "Kuy teav, num pang, kopi dingin"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "kh_tourism"
+    },
+    "KH:food:dessert": {
+      "value": {
+        "zh": "Num kom、num kroch、椰浆糯米甜点",
+        "en": "Num kom, num kroch, coconut sticky-rice sweets",
+        "id": "Num kom, num kroch, manisan ketan kelapa"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "kh_tourism"
+    },
+    "KH:food:dietary": {
+      "value": {
+        "zh": "佛教为主，无全国性禁忌；鱼露和虾酱常见。素食说 no fish sauce / no shrimp paste",
+        "en": "Mostly Buddhist with no national taboo; fish sauce and shrimp paste are common. Ask for no fish sauce or shrimp paste.",
+        "id": "Mayoritas Buddha, tanpa pantangan nasional; kecap ikan dan pasta udang umum. Minta tanpa keduanya."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "kh_tourism"
+    },
+    "LA:food:breakfast": {
+      "value": {
+        "zh": "Khao piak sen 米线汤、khao jee 烤糯米",
+        "en": "Khao piak sen, khao jee",
+        "id": "Khao piak sen, khao jee"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "la_tourism"
+    },
+    "LA:food:dessert": {
+      "value": {
+        "zh": "Khao lam 竹筒糯米饭、nam van 甜汤",
+        "en": "Khao lam, nam van",
+        "id": "Khao lam, nam van"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "la_tourism"
+    },
+    "LA:food:dietary": {
+      "value": {
+        "zh": "糯米饭是主食；鱼露、虾酱常见。素食说 no fish sauce / no meat",
+        "en": "Sticky rice is the staple; fish sauce and shrimp paste are common. Ask for no fish sauce or meat.",
+        "id": "Ketan adalah makanan pokok; kecap ikan dan pasta udang umum. Minta tanpa kecap ikan atau daging."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "la_tourism"
+    },
+    "MM:food:breakfast": {
+      "value": {
+        "zh": "Mohinga 鱼汤米线、e kya kway 油条、laphet thoke",
+        "en": "Mohinga, e kya kway, laphet thoke",
+        "id": "Mohinga, e kya kway, laphet thoke"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "mm_tourism"
+    },
+    "MM:food:dessert": {
+      "value": {
+        "zh": "Shwe yin aye、moun 米糕、棕榈糖甜点",
+        "en": "Shwe yin aye, moun, jaggery sweets",
+        "id": "Shwe yin aye, moun, manisan gula palem"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "mm_tourism"
+    },
+    "MM:food:dietary": {
+      "value": {
+        "zh": "佛教为主；部分民族/地区有清真；猪肉并非普遍。素食说 no meat / no fish sauce",
+        "en": "Mostly Buddhist; halal options exist in some communities; pork is not universal. Ask for no meat or fish sauce.",
+        "id": "Mayoritas Buddha; ada pilihan halal di sebagian komunitas; babi tidak universal. Minta tanpa daging atau kecap ikan."
+      },
+      "asOf": "2026-11-30",
       "sourceId": "mm_tourism"
     }
   },

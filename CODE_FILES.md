@@ -36,7 +36,7 @@
 | `web/components/FlavorExplorer.tsx` | 风味速查菜单与档案纸弹窗 |
 | `web/components/AskClient.tsx` | 问答、逐句引用、来源栏 |
 | `web/components/CompareForm.tsx` | 对比表单 |
-| `web/lib/data.ts` | 200 条事实、10 国、11 个来源 |
+| `web/lib/data.ts` | 230 条事实、10 国、11 个来源 |
 | `web/lib/i18n.ts` | 中 / 英 / 印尼三语字典 |
 | `web/lib/ask-core.ts` | 浏览器内检索 + 引用校验函数 |
 | `web/lib/ask-seed.json` | 问答内容快照 |
