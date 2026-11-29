@@ -236,9 +236,9 @@ export const DOMAINS: Domain[] = [
     code: "food",
     name: L("美食与味觉", "Food & flavours", "Kuliner"),
     blurb: L(
-      "代表菜、辣度、主食",
-      "Signature dishes, heat, staples",
-      "Hidangan khas, pedas, makanan pokok",
+      "代表菜、辣度、主食、早餐、甜点",
+      "Signature dishes, heat, staples, breakfast, sweets",
+      "Hidangan khas, pedas, makanan pokok, sarapan, manisan",
     ),
     icon: "food",
   },
