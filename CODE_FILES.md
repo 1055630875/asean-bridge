@@ -6,7 +6,9 @@
 .
 ├─ web/                       Next.js 15 前端（静态导出 → web/out）
 │  ├─ lib/ask-core.ts         浏览器内检索 + 引用校验
-│  ├─ lib/ask-seed.json       问答内容快照
+│  ├─ lib/ask-seed.json       问答内容快照（230 条）
+│  ├─ lib/entities.ts         30 条实体库（菜 / 地标 / 节庆）
+│  ├─ app/[lang]/entities/    实体索引与详情页
 │  └─ public/index.html       根路径跳转到 ./zh/
 ├─ docs/                      已构建的静态站（Pages 发布目录）
 ├─ server/                    FastAPI + SQLite 本地内容服务（可选）
@@ -37,6 +39,9 @@
 | `web/components/AskClient.tsx` | 问答、逐句引用、来源栏 |
 | `web/components/CompareForm.tsx` | 对比表单 |
 | `web/lib/data.ts` | 230 条事实、10 国、11 个来源 |
+| `web/lib/entities.ts` | 30 条实体：菜 / 地标 / 节庆 |
+| `web/app/[lang]/entities/page.tsx` | 实体索引 |
+| `web/app/[lang]/entities/[id]/page.tsx` | 实体详情 |
 | `web/lib/i18n.ts` | 中 / 英 / 印尼三语字典 |
 | `web/lib/ask-core.ts` | 浏览器内检索 + 引用校验函数 |
 | `web/lib/ask-seed.json` | 问答内容快照 |

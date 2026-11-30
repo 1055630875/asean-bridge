@@ -8,6 +8,7 @@ import { LangSwitcher } from "./LangSwitcher";
 const NAV = [
   { href: "", key: "nav.home" },
   { href: "/countries", key: "nav.countries" },
+  { href: "/entities", key: "nav.entities" },
   { href: "/compare", key: "nav.compare" },
   { href: "/ask", key: "nav.ask" },
   { href: "/sources", key: "nav.sources" },

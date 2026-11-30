@@ -9,6 +9,11 @@ import {
 } from "@/components/FlavorExplorer";
 import { isLang, t, type Lang } from "@/lib/i18n";
 import {
+  entitiesForCountry,
+  entityImage,
+  entityTypeName,
+} from "@/lib/entities";
+import {
   COUNTRIES,
   DOMAINS,
   FACTS,
@@ -50,6 +55,13 @@ export default async function CountryPage({
 
   const country = getCountry(code);
   if (!country) notFound();
+
+  const entityCopy = {
+    zh: { kicker: "02 / 必看清单", title: "三个具体入口", all: "查看全部实体" },
+    en: { kicker: "02 / Shortlist", title: "Three ways in", all: "Browse all entities" },
+    id: { kicker: "02 / Daftar pilihan", title: "Tiga pintu masuk", all: "Lihat semua entitas" },
+  }[lang];
+  const countryEntities = entitiesForCountry(country.code);
 
   const portalLabel = country.officialUrl.includes("baike.baidu.com")
     ? lang === "zh"
@@ -230,6 +242,7 @@ export default async function CountryPage({
         <nav className="mt-6 flex flex-wrap gap-x-6 gap-y-2 border-b border-line pb-3">
           {[
             { href: "#overview", label: t(lang, "country.tab.overview") },
+            { href: "#entities", label: t(lang, "country.tab.entities") },
             { href: "#policies", label: t(lang, "country.tab.policies") },
             { href: "#sources", label: t(lang, "country.tab.sources") },
           ].map((item, index) => (
@@ -296,12 +309,62 @@ export default async function CountryPage({
         </Container>
       </section>
 
+      {/* Entity shortlist */}
+      <section id="entities" className="border-t border-line py-10">
+        <Container>
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="ed-kicker">{entityCopy.kicker}</p>
+              <h2 className="ed-display mt-3 text-[30px] text-ink sm:text-[36px]">
+                {entityCopy.title}
+              </h2>
+            </div>
+            <Link
+              href={`/${lang}/entities`}
+              className="ed-meta text-ink-soft underline decoration-line-strong underline-offset-4 hover:text-accent"
+            >
+              {entityCopy.all} ↗
+            </Link>
+          </div>
+
+          <div className="mt-6 grid border-y border-line sm:grid-cols-3">
+            {countryEntities.map((entity, index) => (
+              <Link
+                key={entity.id}
+                href={`/${lang}/entities/${entity.id}`}
+                className={`group flex flex-col py-4 ${
+                  index > 0 ? "border-t border-line sm:border-t-0 sm:border-l sm:pl-4" : ""
+                }`}
+              >
+                <div className="aspect-[3/2] overflow-hidden bg-paper-2">
+                  <img
+                    src={entityImage(entity)}
+                    alt={entity.name[lang]}
+                    loading="lazy"
+                    className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                </div>
+                <span className="ed-meta mt-3 text-accent">
+                  {entityTypeName(entity.type, lang)}
+                </span>
+                <h3 className="ed-display mt-1 text-[22px] leading-tight text-ink">
+                  {entity.name[lang]}
+                </h3>
+                <p className="mt-1 line-clamp-2 text-[11px] leading-relaxed text-muted">
+                  {entity.summary[lang]}
+                </p>
+              </Link>
+            ))}
+          </div>
+        </Container>
+      </section>
+
       {/* Flavour quick view */}
       <section id="policies" className="border-t border-line py-10">
         <Container>
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
-              <p className="ed-kicker">02 / {t(lang, "country.tab.policies")}</p>
+              <p className="ed-kicker">03 / {t(lang, "country.tab.policies")}</p>
               <h2 className="ed-display mt-3 text-[30px] text-ink sm:text-[36px]">
                 {t(lang, "country.policyTitle")}
               </h2>
@@ -347,7 +410,7 @@ export default async function CountryPage({
       {/* Sources */}
       <section id="sources" className="border-t border-line py-10">
         <Container>
-          <p className="ed-kicker">03 / {t(lang, "country.sourcesTitle")}</p>
+          <p className="ed-kicker">04 / {t(lang, "country.sourcesTitle")}</p>
           <h2 className="ed-display mt-3 text-[30px] text-ink sm:text-[36px]">
             {t(lang, "country.sourcesTitle")}
           </h2>
