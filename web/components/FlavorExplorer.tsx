@@ -5,6 +5,7 @@ import { ArrowUpRight, X } from "lucide-react";
 import { DomainGlyph } from "@/components/DomainGlyph";
 import type { DomainIcon } from "@/lib/data";
 import type { Lang } from "@/lib/i18n";
+import { FLAVOR_DETAIL } from "@/lib/flavor-detail";
 
 export type FlavorRow = {
   key: string;
@@ -35,6 +36,7 @@ const COPY = {
     source: "来源",
     asOf: "更新于",
     open: "OPEN ↗",
+    context: "国家背景",
     desc: {
       food: (v: string, c: string, intro: string) =>
         `${v} 是 ${c} 餐桌上最直接的味觉入口。${intro}`,
@@ -100,6 +102,7 @@ const COPY = {
     source: "Source",
     asOf: "Updated",
     open: "OPEN ↗",
+    context: "Country context",
     desc: {
       food: (v: string, c: string, intro: string) =>
         `${v} is one of the most direct ways into ${c} on a plate. ${intro}`,
@@ -165,6 +168,7 @@ const COPY = {
     source: "Sumber",
     asOf: "Diperbarui",
     open: "OPEN ↗",
+    context: "Konteks negara",
     desc: {
       food: (v: string, c: string, intro: string) =>
         `${v} adalah salah satu pintu rasa paling langsung ke ${c}. ${intro}`,
@@ -354,6 +358,21 @@ export function FlavorExplorer({
                   ) ??
                   intro}
               </p>
+
+              {FLAVOR_DETAIL[lang][`${active.domainCode}.${active.key}`] ? (
+                <p className="mt-3 text-[12px] leading-relaxed text-muted">
+                  {FLAVOR_DETAIL[lang][
+                    `${active.domainCode}.${active.key}`
+                  ]?.(active.value, countryName)}
+                </p>
+              ) : null}
+
+              <div className="mt-4 border-t border-line pt-3">
+                <p className="ed-meta">{c.context}</p>
+                <p className="mt-1 text-[11px] leading-relaxed text-muted">
+                  {intro}
+                </p>
+              </div>
 
               <div className="mt-5 border-t border-line pt-3">
                 <p className="ed-meta">

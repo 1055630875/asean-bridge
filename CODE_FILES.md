@@ -40,6 +40,7 @@
 | `web/components/CompareForm.tsx` | 对比表单 |
 | `web/lib/data.ts` | 230 条事实、10 国、11 个来源 |
 | `web/lib/entities.ts` | 30 条实体：菜 / 地标 / 节庆 |
+| `web/lib/flavor-detail.ts` | 风味速查行级细节文案（三语） |
 | `web/app/[lang]/entities/page.tsx` | 实体索引 |
 | `web/app/[lang]/entities/[id]/page.tsx` | 实体详情 |
 | `web/lib/i18n.ts` | 中 / 英 / 印尼三语字典 |
