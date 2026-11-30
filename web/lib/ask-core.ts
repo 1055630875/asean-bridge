@@ -33,6 +33,19 @@ type Fact = {
   sourceId: string;
 };
 
+type SeedEntity = {
+  id: string;
+  country: string;
+  type: string;
+  name: L10n;
+  summary: L10n;
+  body: L10n;
+  sourceId: string;
+  asOf: string;
+};
+
+const ENTITIES: SeedEntity[] = (seed.entities ?? []) as SeedEntity[];
+
 const FACTS: Fact[] = Object.entries(seed.facts as Record<string, any>).map(
   ([key, f]) => {
     const [country, domain, field] = key.split(":");
@@ -56,6 +69,15 @@ const LABELS: Record<string, L10n> = {};
 for (const rows of Object.values(seed.rows as Record<string, any[]>)) {
   for (const row of rows) LABELS[row.key] = row.label;
 }
+Object.assign(LABELS, {
+  visa: { zh: "签证", en: "Visa", id: "Visa" },
+  safety: { zh: "安全", en: "Safety", id: "Keamanan" },
+  health: { zh: "健康", en: "Health", id: "Kesehatan" },
+  airport: { zh: "机场", en: "Airport", id: "Bandara" },
+  budget: { zh: "预算", en: "Budget", id: "Anggaran" },
+  capital: { zh: "首都", en: "Capital", id: "Ibu kota" },
+  language: { zh: "主要语言", en: "Main language", id: "Bahasa utama" },
+});
 
 const ALIASES: Record<string, string> = {
   印尼: "ID",
@@ -91,7 +113,7 @@ const DOMAIN_KEYWORDS: Record<string, string[]> = {
   food: ["美食", "吃", "菜", "街头", "辣", "food", "eat", "dish", "street", "kuliner", "makan", "pedas", "hidangan", "masakan", "khas", "早餐", "早饭", "甜点", "甜品", "饮食", "忌口", "清真", "breakfast", "dessert", "dietary", "halal", "vegetarian", "sarapan", "manis"],
   places: ["景点", "玩", "城市", "遗产", "风景", "季节", "什么时候", "必去", "地方", "去哪", "place", "visit", "heritage", "season", "destinasi", "wisata", "kota", "tempat"],
   culture: ["文化", "人文", "习俗", "礼仪", "节日", "节庆", "节", "泼水节", "水灯节", "开斋节", "宗教", "culture", "custom", "festival", "etiquette", "songkran", "budaya", "adat", "agama", "语言", "language", "bahasa"],
-  travel: ["货币", "交通", "小费", "英语", "实用", "currency", "transport", "tipping", "english", "practical", "uang", "transportasi", "首都", "capital", "ibu kota"],
+  travel: ["货币", "交通", "小费", "英语", "实用", "currency", "transport", "tipping", "english", "practical", "uang", "transportasi", "首都", "capital", "ibu kota", "签证", "安全", "健康", "机场", "预算", "visa", "safety", "health", "airport", "budget"],
 };
 
 const KEY_HINTS: Record<string, string[]> = {
@@ -105,6 +127,11 @@ const KEY_HINTS: Record<string, string[]> = {
   currency: ["货币", "钱", "currency", "uang", "mata uang"],
   capital: ["首都", "首府", "capital", "ibu kota"],
   language: ["语言", "说什么话", "language", "bahasa"],
+  visa: ["签证", "入境", "visa", "entry"],
+  safety: ["安全", "治安", "safety", "keamanan"],
+  health: ["健康", "疫苗", "饮水", "health", "vaccine", "kesehatan"],
+  airport: ["机场", "航班", "airport", "bandara"],
+  budget: ["预算", "花费", "多少钱", "budget", "biaya"],
   english: ["英语", "english", "bahasa inggris"],
   transport: ["交通", "怎么去", "transport", "transportasi"],
   connect: ["网络", "插座", "sim", "wifi", "internet", "colokan"],
@@ -123,6 +150,7 @@ const PREFERRED = new Set([
   "signature", "spice", "street", "landmark", "season",
   "festival", "greeting", "transport", "breakfast", "dessert", "dietary",
   "capital", "language",
+  "visa", "safety", "health", "airport", "budget",
 ]);
 
 const ASEAN_WORDS = ["东盟", "东南亚", "asean", "southeast asia", "asia tenggara"];
@@ -407,6 +435,47 @@ function composeExtractive(
   return { answer: lines.join("\n\n"), citations };
 }
 
+function matchEntity(question: string): SeedEntity | null {
+  const q = question.toLowerCase();
+  const matches = ENTITIES.filter((entity) => {
+    if (q.includes(entity.id.toLowerCase())) return true;
+    return Object.values(entity.name).some((name) =>
+      q.includes(String(name).toLowerCase()),
+    );
+  }).sort((a, b) => {
+    const length = (entity: SeedEntity) =>
+      Math.max(...Object.values(entity.name).map((name) => String(name).length));
+    return length(b) - length(a);
+  });
+  return matches[0] ?? null;
+}
+
+function composeEntity(
+  entity: SeedEntity,
+  lang: Lang,
+): { answer: string; citations: Citation[] } {
+  const source = SOURCE[entity.sourceId] ?? {};
+  const summary = entity.summary[lang] ?? entity.summary.en ?? "";
+  const cited = /[。！？.!?]\s*$/.test(summary)
+    ? summary.replace(/([。！？.!?])\s*$/, " [S1]$1")
+    : `${summary} [S1]`;
+  const answer = `${entity.name[lang] ?? entity.name.en}：${cited}\n\n${entity.body[lang] ?? entity.body.en}`;
+  const citations: Citation[] = [
+    {
+      marker: "S1",
+      source_id: source.id ?? entity.sourceId,
+      issuer: source.issuer ?? entity.sourceId,
+      title: source.title?.[lang] ?? source.title?.en ?? "",
+      url: source.url ?? "",
+      retrieved: source.retrieved ?? "",
+      quote: summary,
+      country: entity.country,
+      domain: entity.type,
+    },
+  ];
+  return { answer, citations };
+}
+
 function verifyAnswer(
   answer: string,
   citations: Citation[],
@@ -556,6 +625,23 @@ export const askHandler = async (
   const question = String(payload.question ?? "").trim().slice(0, 500);
   const lang = parseLang(payload.lang);
   if (!question) return json(422, { error: "question is required" });
+
+  const entityMatch =
+    detectDomains(question).length === 0 ? matchEntity(question) : null;
+  if (entityMatch) {
+    const composed = composeEntity(entityMatch, lang);
+    const verified = verifyAnswer(composed.answer, composed.citations, lang);
+    return json(200, {
+      answer_md: verified.text,
+      answer_status: verified.stats.verified > 0 ? "answered" : "partial",
+      mode: "extractive",
+      model: { name: null, base_url: null },
+      fallback_reason: null,
+      citations: composed.citations,
+      latency_ms: Date.now() - started,
+      verification: verified.stats,
+    });
+  }
 
   const detected = detectCountries(question);
   const insufficient = (message: string) =>

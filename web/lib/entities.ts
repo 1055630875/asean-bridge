@@ -1,6 +1,6 @@
 import { L, type L10n } from "./data";
 
-export type EntityType = "dish" | "place" | "festival";
+export type EntityType = "dish" | "place" | "festival" | "city";
 
 export type Entity = {
   id: string;
@@ -17,12 +17,19 @@ export const ENTITY_TYPES: { code: EntityType; name: L10n }[] = [
   { code: "dish", name: L("一道菜", "Dish", "Hidangan") },
   { code: "place", name: L("一个地方", "Place", "Tempat") },
   { code: "festival", name: L("一个节庆", "Festival", "Festival") },
+  { code: "city", name: L("一座城市", "City", "Kota") },
 ];
 
 export function entityImage(entity: Entity): string {
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
   const suffix =
-    entity.type === "dish" ? "-food" : entity.type === "festival" ? "-culture" : "";
+    entity.type === "dish"
+      ? "-food"
+      : entity.type === "festival"
+        ? "-culture"
+        : entity.type === "city"
+          ? "-travel"
+          : "";
   return `${basePath}/images/${entity.country}${suffix}.jpg`;
 }
 
@@ -568,6 +575,191 @@ export const ENTITIES: Entity[] = [
     asOf: "2026-11-30",
   },
 ];
+
+const CITY_ENTITIES: Entity[] = [
+  {
+    id: "bangkok",
+    country: "TH",
+    type: "city",
+    name: L("曼谷", "Bangkok", "Bangkok"),
+    summary: L(
+      "泰国最像首都的首都：寺庙、夜市和购物中心挤在同一张地图上。",
+      "Thailand's most capital-like capital: temples, night markets and malls on one map.",
+      "Ibu kota yang paling terasa ibu kota: pura, pasar malam, dan mal di satu peta.",
+    ),
+    body: L(
+      "BTS 和 MRT 能绕开最严重的堵车；老城靠船和步行，暹罗商圈靠轨道。第一次来可以把寺庙放早晨、夜市放晚上，中间留给空调和咖啡。",
+      "The BTS and MRT bypass the worst traffic; the old town works by boat and foot, Siam by rail. Put temples in the morning and markets at night, with air-conditioning and coffee in between.",
+      "BTS dan MRT menghindari macet terburuk; kota tua cocok dengan perahu dan jalan kaki, Siam dengan kereta. Taruh pura di pagi hari, pasar malam di malam hari.",
+    ),
+    sourceId: "th_tourism",
+    asOf: "2026-11-30",
+  },
+  {
+    id: "hanoi",
+    country: "VN",
+    type: "city",
+    name: L("河内", "Hanoi", "Hanoi"),
+    summary: L(
+      "老城、还剑湖和一碗河粉，构成越南最密集的日常。",
+      "Old Quarter, Hoan Kiem Lake and a bowl of pho: Vietnam's densest everyday.",
+      "Kota Tua, Danau Hoan Kiem, dan semangkuk pho: keseharian Vietnam yang paling padat.",
+    ),
+    body: L(
+      "老城适合步行，但过马路要匀速、不要突然退；还剑湖清晨有晨练，晚上有夜市。机场到市区距离不短，预留一小时以上。",
+      "The Old Quarter is walkable, but cross at a steady pace and never step back; Hoan Kiem has exercise at dawn and a night market later. The airport is not close—allow over an hour.",
+      "Kota Tua bisa dijelajahi kaki, tetapi menyeberang dengan langkah tetap dan jangan mundur; Hoan Kiem punya senam pagi dan pasar malam. Bandara cukup jauh—sisakan lebih dari satu jam.",
+    ),
+    sourceId: "vn_tourism",
+    asOf: "2026-11-30",
+  },
+  {
+    id: "kuala-lumpur",
+    country: "MY",
+    type: "city",
+    name: L("吉隆坡", "Kuala Lumpur", "Kuala Lumpur"),
+    summary: L(
+      "双子塔、老街区与多元厨房，把马来西亚压缩进一座城。",
+      "Petronas, old quarters and mixed kitchens compress Malaysia into one city.",
+      "Petronas, kawasan lama, dan dapur beragam memadatkan Malaysia dalam satu kota.",
+    ),
+    body: L(
+      "轻轨和地铁覆盖主要商圈，但换乘不如新加坡顺；老城区适合步行。双子塔观景台和 Batu Caves 最好错峰，午后雷雨很常见。",
+      "Rail covers the main districts but transfers are less smooth than Singapore; the old core is walkable. Time the towers and Batu Caves away from peaks, and expect afternoon storms.",
+      "Kereta melayani distrik utama tetapi transitnya tidak semulus Singapura; pusat lama cocok jalan kaki. Atur waktu Menara dan Batu Caves di luar jam ramai, waspadai hujan sore.",
+    ),
+    sourceId: "my_tourism",
+    asOf: "2026-11-30",
+  },
+  {
+    id: "singapore",
+    country: "SG",
+    type: "city",
+    name: L("新加坡", "Singapore", "Singapura"),
+    summary: L(
+      "一座用规划把热带、移民和金融装进城市国家的岛。",
+      "An island city-state that planned tropical heat, migration and finance into one grid.",
+      "Negara kota pulau yang merencanakan panas tropis, migrasi, dan finansial dalam satu jaringan.",
+    ),
+    body: L(
+      "MRT 几乎能到所有主要区域，EZ-Link/银行卡直接刷；步行加遮雨连廊，午后阵雨也不怕。小贩中心先找排队最短的摊，再找座位。",
+      "The MRT reaches almost everywhere and takes contactless cards; covered walkways make afternoon showers manageable. At hawker centres, find the shortest queue first, then a seat.",
+      "MRT menjangkau hampir semua area dan menerima kartu nirsentuh; lorong beratap membantu saat hujan sore. Di hawker centre, cari antrean terpendek dulu, lalu tempat duduk.",
+    ),
+    sourceId: "sg_tourism",
+    asOf: "2026-11-30",
+  },
+  {
+    id: "jakarta",
+    country: "ID",
+    type: "city",
+    name: L("雅加达", "Jakarta", "Jakarta"),
+    summary: L(
+      "东南亚最庞大的都市之一：堵车、商场、街头摊和旧港并存。",
+      "One of Southeast Asia's largest metros: traffic, malls, street stalls and the old port together.",
+      "Salah satu metropolis terbesar Asia Tenggara: macet, mal, lapak jalanan, dan pelabuhan lama bersama.",
+    ),
+    body: L(
+      "MRT 和 TransJakarta 能绕开一部分堵车，但跨区通行仍要留足时间；Grab/Gojek 比路边拦车透明。老城 Kota Tua 适合半天，商场是本地人的日常客厅。",
+      "The MRT and TransJakarta avoid some traffic, but cross-city trips still need buffer time; Grab/Gojek is more transparent than hailing. Kota Tua suits a half day; malls are the local living room.",
+      "MRT dan TransJakarta menghindari sebagian macet, tetapi perjalanan lintas kota tetap butuh waktu; Grab/Gojek lebih transparan. Kota Tua cocok setengah hari; mal adalah ruang tamu warga.",
+    ),
+    sourceId: "id_tourism",
+    asOf: "2026-11-30",
+  },
+  {
+    id: "manila",
+    country: "PH",
+    type: "city",
+    name: L("马尼拉", "Manila", "Manila"),
+    summary: L(
+      "西班牙老城、巨型商场和吉普尼，把菲律宾的层次摊开。",
+      "Spanish Intramuros, mega-malls and jeepneys lay out the layers of the Philippines.",
+      "Intramuros Spanyol, mal raksasa, dan jeepney membentangkan lapisan Filipina.",
+    ),
+    body: L(
+      "Intramuros 适合步行，但跨区移动容易被堵车拖慢；轻轨覆盖有限。机场航站楼之间距离远，转机至少留三小时，并确认航站楼。",
+      "Intramuros is walkable, but cross-city trips stall in traffic and rail coverage is limited. Airport terminals are far apart; allow three hours for connections and confirm the terminal.",
+      "Intramuros cocok jalan kaki, tetapi perjalanan lintas kota tersendat dan jangkauan kereta terbatas. Terminal bandara berjauhan; sisakan tiga jam untuk transit dan pastikan terminalnya.",
+    ),
+    sourceId: "ph_tourism",
+    asOf: "2026-11-30",
+  },
+  {
+    id: "phnom-penh",
+    country: "KH",
+    type: "city",
+    name: L("金边", "Phnom Penh", "Phnom Penh"),
+    summary: L(
+      "湄公河与洞里萨河交汇处的首都，皇宫和伤痕记忆并置。",
+      "The capital where the Mekong and Tonle Sap meet, royal palace and painful memory side by side.",
+      "Ibu kota pertemuan Mekong dan Tonle Sap, istana dan memori kelam berdampingan.",
+    ),
+    body: L(
+      "皇宫、河岸和中央市场可以一天走完；Tuol Sleng 与 Choeung Ek 需要更安静的时间。市区 tuk-tuk 便宜，但上车前确认价格或使用应用。",
+      "The palace, riverside and Central Market fit one day; Tuol Sleng and Choeung Ek need quieter time. City tuk-tuks are cheap—agree the fare or use an app before boarding.",
+      "Istana, tepi sungai, dan Pasar Sentral cukup sehari; Tuol Sleng dan Choeung Ek butuh waktu tenang. Tuk-tuk kota murah—sepakat harga atau pakai aplikasi sebelum naik.",
+    ),
+    sourceId: "kh_tourism",
+    asOf: "2026-11-30",
+  },
+  {
+    id: "vientiane",
+    country: "LA",
+    type: "city",
+    name: L("万象", "Vientiane", "Vientiane"),
+    summary: L(
+      "湄公河边的慢首都：寺庙、夜市和法式旧街都不着急。",
+      "A slow capital by the Mekong: temples, night market and old French streets in no hurry.",
+      "Ibu kota lambat di tepi Mekong: pura, pasar malam, dan jalan lama Prancis tanpa tergesa.",
+    ),
+    body: L(
+      "市区不大，步行和自行车就能覆盖主要寺庙与河岸；夜市沿湄公河展开。去琅勃拉邦可坐夜巴或火车，火车票要提前买。",
+      "The centre is small enough for walking and bicycles, covering the main temples and riverfront; the night market runs along the Mekong. For Luang Prabang, book the train or night bus ahead.",
+      "Pusat kota cukup kecil untuk jalan kaki dan sepeda, mencakup pura utama dan tepi sungai; pasar malam di sepanjang Mekong. Untuk Luang Prabang, pesan kereta atau bus malam lebih awal.",
+    ),
+    sourceId: "la_tourism",
+    asOf: "2026-11-30",
+  },
+  {
+    id: "yangon",
+    country: "MM",
+    type: "city",
+    name: L("仰光", "Yangon", "Yangon"),
+    summary: L(
+      "大金塔、殖民旧楼和环线火车，构成缅甸最密集的城市切片。",
+      "Shwedagon, colonial blocks and the circle line make Myanmar's densest urban slice.",
+      "Shwedagon, bangunan kolonial, dan kereta lingkar membentuk potongan kota terpadat Myanmar.",
+    ),
+    body: L(
+      "大金塔最好在傍晚去，预留脱鞋和安检时间；环线火车适合看城外日常，但车况旧、耗时。市区堵车，过马路要耐心。",
+      "Go to Shwedagon in the late afternoon and allow time for shoes-off and security; the circle line shows everyday outskirts, but is old and slow. Traffic is heavy—cross roads patiently.",
+      "Datang ke Shwedagon sore hari dan sisakan waktu untuk lepas alas kaki serta pemeriksaan; kereta lingkar menunjukkan pinggiran sehari-hari, tetapi tua dan lambat. Lalu lintas padat—menyeberang dengan sabar.",
+    ),
+    sourceId: "mm_tourism",
+    asOf: "2026-11-30",
+  },
+  {
+    id: "bandar-seri-begawan",
+    country: "BN",
+    type: "city",
+    name: L("斯里巴加湾市", "Bandar Seri Begawan", "Bandar Seri Begawan"),
+    summary: L(
+      "文莱的首都，清真寺、水村和安静到有点不真实的街道。",
+      "Brunei's capital: mosque, water village and streets quiet enough to feel unreal.",
+      "Ibu kota Brunei: masjid, kampung air, dan jalan yang sunyi hingga terasa tidak nyata.",
+    ),
+    body: L(
+      "清真寺和水村可以半天看完，晚上沿河散步；市内公交班次少，打车/Grab 更实际。周五中午礼拜时段，部分店铺会短暂关门。",
+      "The mosque and water village fit a half day, with an evening walk by the river; city buses are infrequent, so taxis or Grab are more practical. Some shops close briefly around Friday midday prayers.",
+      "Masjid dan kampung air cukup setengah hari, lalu jalan sore di tepi sungai; bus kota jarang, jadi taksi atau Grab lebih praktis. Sebagian toko tutup sebentar saat salat Jumat.",
+    ),
+    sourceId: "bn_tourism",
+    asOf: "2026-11-30",
+  },
+];
+
+ENTITIES.push(...CITY_ENTITIES);
 
 export function getEntity(id: string): Entity | undefined {
   return ENTITIES.find((entity) => entity.id === id);

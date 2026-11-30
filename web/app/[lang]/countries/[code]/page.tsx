@@ -57,11 +57,55 @@ export default async function CountryPage({
   if (!country) notFound();
 
   const entityCopy = {
-    zh: { kicker: "02 / 必看清单", title: "三个具体入口", all: "查看全部实体" },
-    en: { kicker: "02 / Shortlist", title: "Three ways in", all: "Browse all entities" },
-    id: { kicker: "02 / Daftar pilihan", title: "Tiga pintu masuk", all: "Lihat semua entitas" },
+    zh: { kicker: "02 / 必看清单", title: "四个具体入口", all: "查看全部实体" },
+    en: { kicker: "02 / Shortlist", title: "Four ways in", all: "Browse all entities" },
+    id: { kicker: "02 / Daftar pilihan", title: "Empat pintu masuk", all: "Lihat semua entitas" },
   }[lang];
   const countryEntities = entitiesForCountry(country.code);
+
+  const practicalCopy = {
+    zh: {
+      kicker: "04 / 实用信息",
+      title: "签证、安全、健康、机场、预算",
+      visa: "签证",
+      safety: "安全",
+      health: "健康",
+      airport: "机场",
+      budget: "预算",
+    },
+    en: {
+      kicker: "04 / Practical notes",
+      title: "Visa, safety, health, airport, budget",
+      visa: "Visa",
+      safety: "Safety",
+      health: "Health",
+      airport: "Airport",
+      budget: "Budget",
+    },
+    id: {
+      kicker: "04 / Catatan praktis",
+      title: "Visa, keamanan, kesehatan, bandara, anggaran",
+      visa: "Visa",
+      safety: "Keamanan",
+      health: "Kesehatan",
+      airport: "Bandara",
+      budget: "Anggaran",
+    },
+  }[lang];
+
+  const practicalRows = (
+    [
+      ["visa", practicalCopy.visa],
+      ["safety", practicalCopy.safety],
+      ["health", practicalCopy.health],
+      ["airport", practicalCopy.airport],
+      ["budget", practicalCopy.budget],
+    ] as const
+  ).map(([key, label]) => ({
+    key,
+    label,
+    fact: getFact(country.code, "travel", key),
+  }));
 
   const portalLabel = country.officialUrl.includes("baike.baidu.com")
     ? lang === "zh"
@@ -244,6 +288,7 @@ export default async function CountryPage({
             { href: "#overview", label: t(lang, "country.tab.overview") },
             { href: "#entities", label: t(lang, "country.tab.entities") },
             { href: "#policies", label: t(lang, "country.tab.policies") },
+            { href: "#practical", label: t(lang, "country.tab.practical") },
             { href: "#sources", label: t(lang, "country.tab.sources") },
           ].map((item, index) => (
             <a
@@ -327,7 +372,7 @@ export default async function CountryPage({
             </Link>
           </div>
 
-          <div className="mt-6 grid border-y border-line sm:grid-cols-3">
+          <div className="mt-6 grid border-y border-line sm:grid-cols-2 lg:grid-cols-4">
             {countryEntities.map((entity, index) => (
               <Link
                 key={entity.id}
@@ -407,10 +452,41 @@ export default async function CountryPage({
         </Container>
       </section>
 
+      {/* Practical notes */}
+      <section id="practical" className="border-t border-line py-10">
+        <Container>
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <p className="ed-kicker">{practicalCopy.kicker}</p>
+            <p className="ed-meta">05 / 05</p>
+          </div>
+          <h2 className="ed-display mt-3 text-[30px] text-ink sm:text-[36px]">
+            {practicalCopy.title}
+          </h2>
+
+          <dl className="mt-6 border-t border-line">
+            {practicalRows.map((row) => (
+              <div
+                key={row.key}
+                className="grid grid-cols-[5.5rem_minmax(0,1fr)] gap-4 border-b border-line py-3 sm:grid-cols-[8rem_minmax(0,1fr)]"
+              >
+                <dt className="ed-meta pt-0.5">{row.label}</dt>
+                <dd className="text-[12px] leading-relaxed text-ink-soft">
+                  {row.fact?.value[lang] ?? "—"}
+                </dd>
+              </div>
+            ))}
+          </dl>
+
+          <p className="mt-3 max-w-2xl text-[10px] leading-relaxed text-muted">
+            {t(lang, "demo.banner")}
+          </p>
+        </Container>
+      </section>
+
       {/* Sources */}
       <section id="sources" className="border-t border-line py-10">
         <Container>
-          <p className="ed-kicker">04 / {t(lang, "country.sourcesTitle")}</p>
+          <p className="ed-kicker">05 / {t(lang, "country.sourcesTitle")}</p>
           <h2 className="ed-display mt-3 text-[30px] text-ink sm:text-[36px]">
             {t(lang, "country.sourcesTitle")}
           </h2>

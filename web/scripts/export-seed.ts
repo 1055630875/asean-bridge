@@ -9,6 +9,7 @@ import {
   SOURCES,
   UNAVAILABLE_COUNTRIES,
 } from "../lib/data";
+import { ENTITIES } from "../lib/entities";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const out = resolve(here, "../../server/seed.json");
@@ -28,6 +29,7 @@ const seed = {
   rows: DOMAIN_ROWS,
   facts,
   sources: SOURCES,
+  entities: ENTITIES,
 };
 
 writeFileSync(out, `${JSON.stringify(seed, null, 2)}\n`, "utf8");

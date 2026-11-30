@@ -6,8 +6,8 @@
 .
 ├─ web/                       Next.js 15 前端（静态导出 → web/out）
 │  ├─ lib/ask-core.ts         浏览器内检索 + 引用校验
-│  ├─ lib/ask-seed.json       问答内容快照（250 条）
-│  ├─ lib/entities.ts         30 条实体库（菜 / 地标 / 节庆）
+│  ├─ lib/ask-seed.json       问答内容快照（300 条）
+│  ├─ lib/entities.ts         40 条实体库（菜 / 地标 / 节庆 / 城市）
 │  ├─ app/[lang]/entities/    实体索引与详情页
 │  └─ public/index.html       根路径跳转到 ./zh/
 ├─ docs/                      已构建的静态站（Pages 发布目录）
@@ -38,8 +38,8 @@
 | `web/components/FlavorExplorer.tsx` | 风味速查菜单与档案纸弹窗 |
 | `web/components/AskClient.tsx` | 问答、逐句引用、来源栏 |
 | `web/components/CompareForm.tsx` | 对比表单 |
-| `web/lib/data.ts` | 250 条事实、10 国、11 个来源 |
-| `web/lib/entities.ts` | 30 条实体：菜 / 地标 / 节庆 |
+| `web/lib/data.ts` | 300 条事实、10 国、11 个来源 |
+| `web/lib/entities.ts` | 40 条实体：菜 / 地标 / 节庆 / 城市 |
 | `web/lib/flavor-detail.ts` | 风味速查行级细节文案（三语） |
 | `web/app/[lang]/entities/page.tsx` | 实体索引 |
 | `web/app/[lang]/entities/[id]/page.tsx` | 实体详情 |

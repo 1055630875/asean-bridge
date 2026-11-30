@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:27:38.206Z",
+  "generatedAt": "2026-11-30T14:36:17.975Z",
   "countries": [
     {
       "code": "ID",
@@ -2809,6 +2809,456 @@
       },
       "asOf": "2026-11-30",
       "sourceId": "mm_tourism"
+    },
+    "ID:travel:visa": {
+      "value": {
+        "zh": "中国护照通常需提前办签证或电子签；入境政策以印尼移民局为准",
+        "en": "Chinese passports usually need a visa or e-VOA; check Indonesian immigration.",
+        "id": "Paspor Tiongkok biasanya perlu visa atau e-VOA; cek imigrasi Indonesia."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "id_tourism"
+    },
+    "ID:travel:safety": {
+      "value": {
+        "zh": "总体适合旅行；注意飞车抢包、夜间偏僻路段和交通规则",
+        "en": "Generally safe; watch bag snatching, isolated night streets and traffic.",
+        "id": "Umumnya aman; waspadai begal, jalan sepi malam, dan lalu lintas."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "id_tourism"
+    },
+    "ID:travel:health": {
+      "value": {
+        "zh": "注意饮水、防晒和蚊虫；登革热风险按地区不同",
+        "en": "Watch water, sun and mosquitoes; dengue risk varies by region.",
+        "id": "Perhatikan air, matahari, dan nyamuk; risiko demam berdarah berbeda per daerah."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "id_tourism"
+    },
+    "ID:travel:airport": {
+      "value": {
+        "zh": "雅加达苏加诺-哈达 CGK；哈利姆 HLP",
+        "en": "Jakarta Soekarno-Hatta (CGK); Halim (HLP).",
+        "id": "Jakarta Soekarno-Hatta (CGK); Halim (HLP)."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "id_tourism"
+    },
+    "ID:travel:budget": {
+      "value": {
+        "zh": "中等偏低：青旅和路边摊便宜，城市打车与酒类偏高",
+        "en": "Low-to-mid: hostels and street food are cheap; city transport and alcohol cost more.",
+        "id": "Menengah ke bawah: hostel dan makanan jalanan murah; transport kota dan alkohol lebih mahal."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "id_tourism"
+    },
+    "MY:travel:visa": {
+      "value": {
+        "zh": "中国护照通常需签证或电子签；以马来西亚移民局为准",
+        "en": "Chinese passports usually need a visa or e-visa; check Malaysian immigration.",
+        "id": "Paspor Tiongkok biasanya perlu visa atau e-visa; cek imigrasi Malaysia."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "my_tourism"
+    },
+    "MY:travel:safety": {
+      "value": {
+        "zh": "总体安全；注意摩托抢包、夜市人流和雨季积水",
+        "en": "Generally safe; watch motorbike bag snatching, crowded markets and wet-season flooding.",
+        "id": "Umumnya aman; waspadai begal motor, pasar ramai, dan banjir musim hujan."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "my_tourism"
+    },
+    "MY:travel:health": {
+      "value": {
+        "zh": "注意防晒、蚊虫和冰饮卫生；登革热按地区",
+        "en": "Watch sun, mosquitoes and ice hygiene; dengue varies by region.",
+        "id": "Perhatikan matahari, nyamuk, dan kebersihan es; demam berdarah berbeda per daerah."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "my_tourism"
+    },
+    "MY:travel:airport": {
+      "value": {
+        "zh": "吉隆坡 KLIA/KLIA2；梳邦 SZB",
+        "en": "Kuala Lumpur KLIA/KLIA2; Subang (SZB).",
+        "id": "Kuala Lumpur KLIA/KLIA2; Subang (SZB)."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "my_tourism"
+    },
+    "MY:travel:budget": {
+      "value": {
+        "zh": "中等：住宿跨度大，槟城与马六甲通常低于吉隆坡",
+        "en": "Mid-range: lodging spans widely; Penang and Melaka usually cost less than KL.",
+        "id": "Menengah: harga penginapan bervariasi; Penang dan Melaka biasanya lebih murah dari KL."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "my_tourism"
+    },
+    "TH:travel:visa": {
+      "value": {
+        "zh": "中国护照是否免签会调整；出发前查泰国移民局",
+        "en": "Visa-free rules for Chinese passports change; check Thai immigration before booking.",
+        "id": "Aturan bebas visa untuk paspor Tiongkok berubah; cek imigrasi Thailand sebelum memesan."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "th_tourism"
+    },
+    "TH:travel:safety": {
+      "value": {
+        "zh": "旅游区总体安全；注意 tuk-tuk 报价、扒手和夜间",
+        "en": "Tourist areas are generally safe; watch tuk-tuk fares, pickpockets and night streets.",
+        "id": "Area wisata umumnya aman; waspadai tarif tuk-tuk, copet, dan jalan malam."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "th_tourism"
+    },
+    "TH:travel:health": {
+      "value": {
+        "zh": "注意防晒、蚊虫和街边冰饮；登革热按地区",
+        "en": "Watch sun, mosquitoes and street ice; dengue varies by region.",
+        "id": "Perhatikan matahari, nyamuk, dan es jalanan; demam berdarah berbeda per daerah."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "th_tourism"
+    },
+    "TH:travel:airport": {
+      "value": {
+        "zh": "曼谷素万那普 BKK；廊曼 DMK",
+        "en": "Bangkok Suvarnabhumi (BKK); Don Mueang (DMK).",
+        "id": "Bangkok Suvarnabhumi (BKK); Don Mueang (DMK)."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "th_tourism"
+    },
+    "TH:travel:budget": {
+      "value": {
+        "zh": "中等：路边摊便宜，海岛和曼谷住宿偏高",
+        "en": "Mid-range: street food is cheap; islands and Bangkok lodging cost more.",
+        "id": "Menengah: makanan jalanan murah; pulau dan penginapan Bangkok lebih mahal."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "th_tourism"
+    },
+    "VN:travel:visa": {
+      "value": {
+        "zh": "中国护照需电子签或签证；以越南移民局为准",
+        "en": "Chinese passports need an e-visa or visa; check Vietnamese immigration.",
+        "id": "Paspor Tiongkok perlu e-visa atau visa; cek imigrasi Vietnam."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "vn_tourism"
+    },
+    "VN:travel:safety": {
+      "value": {
+        "zh": "总体安全；注意摩托抢包、过马路和夜间",
+        "en": "Generally safe; watch motorbike bag snatching, crossing roads and night streets.",
+        "id": "Umumnya aman; waspadai begal motor, menyeberang jalan, dan malam hari."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "vn_tourism"
+    },
+    "VN:travel:health": {
+      "value": {
+        "zh": "注意饮水、防晒和蚊虫；北部山区疟疾风险",
+        "en": "Watch water, sun and mosquitoes; malaria risk in northern highlands.",
+        "id": "Perhatikan air, matahari, dan nyamuk; risiko malaria di dataran tinggi utara."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "vn_tourism"
+    },
+    "VN:travel:airport": {
+      "value": {
+        "zh": "河内内排 HAN；胡志明新山一 SGN",
+        "en": "Hanoi Noi Bai (HAN); Ho Chi Minh City Tan Son Nhat (SGN).",
+        "id": "Hanoi Noi Bai (HAN); Ho Chi Minh Tan Son Nhat (SGN)."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "vn_tourism"
+    },
+    "VN:travel:budget": {
+      "value": {
+        "zh": "偏低到中等：街头餐饮便宜，旺季机票和住宿上涨",
+        "en": "Low-to-mid: street food is cheap; peak-season flights and rooms rise.",
+        "id": "Menengah ke bawah: makanan jalanan murah; tiket dan kamar musim ramai naik."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "vn_tourism"
+    },
+    "SG:travel:visa": {
+      "value": {
+        "zh": "中国护照通常需签证；以新加坡移民局为准",
+        "en": "Chinese passports usually need a visa; check Singapore immigration.",
+        "id": "Paspor Tiongkok biasanya perlu visa; cek imigrasi Singapura."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "sg_tourism"
+    },
+    "SG:travel:safety": {
+      "value": {
+        "zh": "非常安全；注意交通规则、禁烟区和夜间",
+        "en": "Very safe; watch traffic rules, no-smoking zones and night streets.",
+        "id": "Sangat aman; perhatikan aturan lalu lintas, kawasan dilarang merokok, dan malam."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "sg_tourism"
+    },
+    "SG:travel:health": {
+      "value": {
+        "zh": "饮水安全；注意防晒、空调温差和蚊虫",
+        "en": "Tap water is safe; watch sun, air-conditioning shifts and mosquitoes.",
+        "id": "Air keran aman; perhatikan matahari, perbedaan AC, dan nyamuk."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "sg_tourism"
+    },
+    "SG:travel:airport": {
+      "value": {
+        "zh": "樟宜机场 SIN",
+        "en": "Changi Airport (SIN).",
+        "id": "Bandara Changi (SIN)."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "sg_tourism"
+    },
+    "SG:travel:budget": {
+      "value": {
+        "zh": "偏高：住宿和酒类贵，小贩中心能把餐费压下来",
+        "en": "High: lodging and alcohol are costly; hawker centres keep meals affordable.",
+        "id": "Tinggi: penginapan dan alkohol mahal; hawker centre menekan biaya makan."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "sg_tourism"
+    },
+    "PH:travel:visa": {
+      "value": {
+        "zh": "中国护照需提前办签证；以菲律宾驻华使馆为准",
+        "en": "Chinese passports need a visa in advance; check the Philippine embassy.",
+        "id": "Paspor Tiongkok perlu visa lebih dulu; cek kedutaan Filipina."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "ph_tourism"
+    },
+    "PH:travel:safety": {
+      "value": {
+        "zh": "旅游区总体安全；注意扒手、夜间和台风季预警",
+        "en": "Tourist areas are generally safe; watch pickpockets, night streets and typhoon alerts.",
+        "id": "Area wisata umumnya aman; waspadai copet, malam, dan peringatan topan."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "ph_tourism"
+    },
+    "PH:travel:health": {
+      "value": {
+        "zh": "注意饮水、防晒、蚊虫；台风季看预警",
+        "en": "Watch water, sun and mosquitoes; check typhoon alerts in season.",
+        "id": "Perhatikan air, matahari, dan nyamuk; cek peringatan topan di musimnya."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "ph_tourism"
+    },
+    "PH:travel:airport": {
+      "value": {
+        "zh": "马尼拉 NAIA；克拉克 CRK",
+        "en": "Manila NAIA (MNL); Clark (CRK).",
+        "id": "Manila NAIA (MNL); Clark (CRK)."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "ph_tourism"
+    },
+    "PH:travel:budget": {
+      "value": {
+        "zh": "偏低到中等：餐饮便宜，海岛交通和住宿偏高",
+        "en": "Low-to-mid: food is cheap; island transport and lodging cost more.",
+        "id": "Menengah ke bawah: makanan murah; transport pulau dan penginapan lebih mahal."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "ph_tourism"
+    },
+    "BN:travel:visa": {
+      "value": {
+        "zh": "中国护照需提前办签证或入境许可；以文莱移民局为准",
+        "en": "Chinese passports need a visa or entry permit; check Brunei immigration.",
+        "id": "Paspor Tiongkok perlu visa atau izin masuk; cek imigrasi Brunei."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "bn_tourism"
+    },
+    "BN:travel:safety": {
+      "value": {
+        "zh": "治安良好；注意周五礼拜时段和交通",
+        "en": "Very safe; note Friday prayer hours and road traffic.",
+        "id": "Sangat aman; perhatikan waktu salat Jumat dan lalu lintas."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "bn_tourism"
+    },
+    "BN:travel:health": {
+      "value": {
+        "zh": "饮水安全；注意防晒、蚊虫和空调温差",
+        "en": "Tap water is safe; watch sun, mosquitoes and air-conditioning shifts.",
+        "id": "Air keran aman; perhatikan matahari, nyamuk, dan perbedaan AC."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "bn_tourism"
+    },
+    "BN:travel:airport": {
+      "value": {
+        "zh": "文莱国际机场 BWN",
+        "en": "Brunei International Airport (BWN).",
+        "id": "Bandara Internasional Brunei (BWN)."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "bn_tourism"
+    },
+    "BN:travel:budget": {
+      "value": {
+        "zh": "中等偏高：住宿选择少，餐饮和交通价格稳定",
+        "en": "Mid-to-high: limited lodging, stable food and transport prices.",
+        "id": "Menengah ke atas: pilihan penginapan terbatas, harga makanan dan transport stabil."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "bn_tourism"
+    },
+    "KH:travel:visa": {
+      "value": {
+        "zh": "可办电子签或落地签；以柬埔寨移民局为准",
+        "en": "E-visa or visa on arrival is available; check Cambodian immigration.",
+        "id": "E-visa atau visa on arrival tersedia; cek imigrasi Kamboja."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "kh_tourism"
+    },
+    "KH:travel:safety": {
+      "value": {
+        "zh": "旅游区总体安全；注意扒手、夜间和交通",
+        "en": "Tourist areas are generally safe; watch pickpockets, night streets and traffic.",
+        "id": "Area wisata umumnya aman; waspadai copet, malam, dan lalu lintas."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "kh_tourism"
+    },
+    "KH:travel:health": {
+      "value": {
+        "zh": "注意饮水、防晒和蚊虫；登革热与疟疾按地区",
+        "en": "Watch water, sun and mosquitoes; dengue and malaria vary by region.",
+        "id": "Perhatikan air, matahari, dan nyamuk; demam berdarah dan malaria berbeda per daerah."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "kh_tourism"
+    },
+    "KH:travel:airport": {
+      "value": {
+        "zh": "金边 PNH；暹粒 REP",
+        "en": "Phnom Penh (PNH); Siem Reap (REP).",
+        "id": "Phnom Penh (PNH); Siem Reap (REP)."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "kh_tourism"
+    },
+    "KH:travel:budget": {
+      "value": {
+        "zh": "偏低：餐饮住宿便宜，门票和包车占大头",
+        "en": "Low: food and lodging are cheap; tickets and hired cars add up.",
+        "id": "Rendah: makanan dan penginapan murah; tiket dan sewa mobil menambah biaya."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "kh_tourism"
+    },
+    "LA:travel:visa": {
+      "value": {
+        "zh": "可办电子签或落地签；以老挝移民局为准",
+        "en": "E-visa or visa on arrival is available; check Lao immigration.",
+        "id": "E-visa atau visa on arrival tersedia; cek imigrasi Laos."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "la_tourism"
+    },
+    "LA:travel:safety": {
+      "value": {
+        "zh": "总体安全；注意夜间、摩托车和偏远地区",
+        "en": "Generally safe; watch night streets, motorbikes and remote areas.",
+        "id": "Umumnya aman; waspadai malam, motor, dan daerah terpencil."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "la_tourism"
+    },
+    "LA:travel:health": {
+      "value": {
+        "zh": "注意饮水、防晒和蚊虫；疟疾按地区",
+        "en": "Watch water, sun and mosquitoes; malaria varies by region.",
+        "id": "Perhatikan air, matahari, dan nyamuk; malaria berbeda per daerah."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "la_tourism"
+    },
+    "LA:travel:airport": {
+      "value": {
+        "zh": "万象瓦岱 VTE；琅勃拉邦 LPQ",
+        "en": "Vientiane Wattay (VTE); Luang Prabang (LPQ).",
+        "id": "Vientiane Wattay (VTE); Luang Prabang (LPQ)."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "la_tourism"
+    },
+    "LA:travel:budget": {
+      "value": {
+        "zh": "偏低：住宿餐饮便宜，交通耗时",
+        "en": "Low: lodging and food are cheap; transport is slow.",
+        "id": "Rendah: penginapan dan makanan murah; transportasi lambat."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "la_tourism"
+    },
+    "MM:travel:visa": {
+      "value": {
+        "zh": "中国护照需提前办签证或电子签；以缅甸移民局为准",
+        "en": "Chinese passports need a visa or e-visa; check Myanmar immigration.",
+        "id": "Paspor Tiongkok perlu visa atau e-visa; cek imigrasi Myanmar."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "mm_tourism"
+    },
+    "MM:travel:safety": {
+      "value": {
+        "zh": "出行前查旅行提示；注意夜间、偏远地区和局势",
+        "en": "Check travel advisories; watch night streets, remote areas and the security situation.",
+        "id": "Cek imbauan perjalanan; waspadai malam, daerah terpencil, dan situasi keamanan."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "mm_tourism"
+    },
+    "MM:travel:health": {
+      "value": {
+        "zh": "注意饮水、防晒和蚊虫；疟疾与登革热按地区",
+        "en": "Watch water, sun and mosquitoes; malaria and dengue vary by region.",
+        "id": "Perhatikan air, matahari, dan nyamuk; malaria dan demam berdarah berbeda per daerah."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "mm_tourism"
+    },
+    "MM:travel:airport": {
+      "value": {
+        "zh": "仰光 RGN；曼德勒 MDL",
+        "en": "Yangon (RGN); Mandalay (MDL).",
+        "id": "Yangon (RGN); Mandalay (MDL)."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "mm_tourism"
+    },
+    "MM:travel:budget": {
+      "value": {
+        "zh": "偏低：住宿餐饮便宜，现金和交通需准备",
+        "en": "Low: lodging and food are cheap; bring cash and plan transport.",
+        "id": "Rendah: penginapan dan makanan murah; bawa tunai dan rencanakan transport."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "mm_tourism"
     }
   },
   "sources": [
@@ -2984,6 +3434,888 @@
       "countries": [
         "MM"
       ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "nasi-goreng",
+      "country": "ID",
+      "type": "dish",
+      "name": {
+        "zh": "印尼炒饭",
+        "en": "Nasi goreng",
+        "id": "Nasi goreng"
+      },
+      "summary": {
+        "zh": "从街边 warung 到酒店早餐都能点到，甜酱油是它的底色。",
+        "en": "From a street warung to a hotel breakfast, sweet soy sauce is the baseline.",
+        "id": "Dari warung sampai sarapan hotel, kecap manis adalah dasarnya."
+      },
+      "body": {
+        "zh": "印尼炒饭用隔夜饭、甜酱油、红葱和参巴快炒，常配煎蛋、虾片与腌黄瓜。它不算某一地的专利，而是全国都能吃到的一张日常底稿。",
+        "en": "It is day-old rice flashed with sweet soy, shallot and sambal, usually with a fried egg, crackers and pickles. Not the property of one region, it is a national everyday baseline.",
+        "id": "Nasi goreng dimasak cepat dengan kecap manis, bawang merah, dan sambal, biasanya dengan telur mata sapi, kerupuk, dan acar. Bukan milik satu daerah, melainkan dasar keseharian nasional."
+      },
+      "sourceId": "id_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "bromo",
+      "country": "ID",
+      "type": "place",
+      "name": {
+        "zh": "布罗莫火山",
+        "en": "Mount Bromo",
+        "id": "Gunung Bromo"
+      },
+      "summary": {
+        "zh": "在火山口边缘看日出，是爪哇最像异星的清晨。",
+        "en": "Sunrise over the crater rim is Java at its most otherworldly.",
+        "id": "Matahari terbit di bibir kawah adalah pagi Jawa yang paling seperti dunia lain."
+      },
+      "body": {
+        "zh": "布罗莫位于东爪哇 Bromo Tengger Semeru 国家公园，通常从 Cemoro Lawang 凌晨出发。旱季路况更稳，但清晨接近零度，需带厚外套。",
+        "en": "It sits in Bromo Tengger Semeru National Park and is usually reached from Cemoro Lawang before dawn. Dry-season roads are steadier, but dawn is near freezing, so bring a warm layer.",
+        "id": "Terletak di Taman Nasional Bromo Tengger Semeru dan biasanya dicapai dari Cemoro Lawang sebelum fajar. Jalan lebih stabil di musim kering, tetapi pagi hampir membeku, jadi bawa jaket."
+      },
+      "sourceId": "id_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "nyepi",
+      "country": "ID",
+      "type": "festival",
+      "name": {
+        "zh": "静居日",
+        "en": "Nyepi",
+        "id": "Nyepi"
+      },
+      "summary": {
+        "zh": "巴厘岛全天静默、机场停航的一天，用安静迎接新年。",
+        "en": "A day when Bali goes silent and the airport closes to welcome the new year.",
+        "id": "Sehari ketika Bali hening dan bandara tutup untuk menyambut tahun baru."
+      },
+      "body": {
+        "zh": "Nyepi 前一天有 Ogoh-ogoh 纸偶游行，节日当天不点灯、不出门、不喧哗。具体日期按巴厘历每年不同。",
+        "en": "The eve brings Ogoh-ogoh effigy parades; on the day itself there are no lights, no travel and no noise. The date follows the Balinese calendar and changes yearly.",
+        "id": "Malam sebelumnya ada pawai ogoh-ogoh; pada hari itu tidak ada lampu, perjalanan, atau keramaian. Tanggalnya mengikuti kalender Bali dan berubah tiap tahun."
+      },
+      "sourceId": "id_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "nasi-lemak",
+      "country": "MY",
+      "type": "dish",
+      "name": {
+        "zh": "椰浆饭",
+        "en": "Nasi lemak",
+        "id": "Nasi lemak"
+      },
+      "summary": {
+        "zh": "椰浆饭是马来西亚的全民早餐，甜辣参巴是灵魂。",
+        "en": "Nasi lemak is the national breakfast, and sweet-spicy sambal is its soul.",
+        "id": "Nasi lemak adalah sarapan nasional, dan sambal manis-pedas adalah jiwanya."
+      },
+      "body": {
+        "zh": "椰浆蒸饭配参巴、江鱼仔、花生、黄瓜和水煮蛋，常以香蕉叶包裹。从路边摊到餐厅都能找到，不同州属会加不同配菜。",
+        "en": "Coconut rice comes with sambal, anchovies, peanuts, cucumber and boiled egg, often wrapped in banana leaf. It ranges from roadside stalls to restaurants, with regional additions.",
+        "id": "Nasi santan disajikan dengan sambal, ikan bilis, kacang, timun, dan telur rebus, sering dibungkus daun pisang. Ada dari warung sampai restoran, dengan tambahan khas daerah."
+      },
+      "sourceId": "my_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "petronas-towers",
+      "country": "MY",
+      "type": "place",
+      "name": {
+        "zh": "双子塔",
+        "en": "Petronas Towers",
+        "id": "Menara Petronas"
+      },
+      "summary": {
+        "zh": "双子塔是吉隆坡最直接的天际线，也是这座城市的名片。",
+        "en": "The twin towers are Kuala Lumpur's most direct skyline and signature.",
+        "id": "Menara kembar adalah garis langit Kuala Lumpur yang paling langsung."
+      },
+      "body": {
+        "zh": "452 米的双塔由 Cesar Pelli 设计，天桥连接两塔。白天看结构与光影，晚上看整点灯光；观景台需提前预约。",
+        "en": "The 452-metre towers by Cesar Pelli are linked by a skybridge. See the structure by day and the lights by night; observation decks need advance booking.",
+        "id": "Menara setinggi 452 meter karya Cesar Pelli dihubungkan jembatan langit. Lihat strukturnya siang hari dan lampunya malam; dek observasi perlu dipesan."
+      },
+      "sourceId": "my_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "thaipusam",
+      "country": "MY",
+      "type": "festival",
+      "name": {
+        "zh": "大宝森节",
+        "en": "Thaipusam",
+        "id": "Thaipusam"
+      },
+      "summary": {
+        "zh": "大宝森节的黑风洞游行，是马来西亚最强烈的宗教现场之一。",
+        "en": "The Thaipusam procession to Batu Caves is one of Malaysia's most intense religious scenes.",
+        "id": "Prosesi Thaipusam ke Batu Caves adalah salah satu adegan religius paling intens di Malaysia."
+      },
+      "body": {
+        "zh": "信徒从吉隆坡市区游行到黑风洞，以银 chariot、卡瓦第（kavadi）和打破椰壳表达还愿。场面拥挤，拍摄前先征得同意。",
+        "en": "Devotees process from Kuala Lumpur to Batu Caves, carrying kavadi and breaking coconuts as vows. It is crowded; ask before photographing.",
+        "id": "Umat berprosesi dari Kuala Lumpur ke Batu Caves, membawa kavadi dan memecah kelapa sebagai nazar. Sangat padat; minta izin sebelum memotret."
+      },
+      "sourceId": "my_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "pad-thai",
+      "country": "TH",
+      "type": "dish",
+      "name": {
+        "zh": "泰式炒河粉",
+        "en": "Pad Thai",
+        "id": "Pad Thai"
+      },
+      "summary": {
+        "zh": "泰式炒河粉是泰国最容易入口的一道国民菜。",
+        "en": "Pad Thai is Thailand's most approachable national dish.",
+        "id": "Pad Thai adalah hidangan nasional Thailand yang paling mudah didekati."
+      },
+      "body": {
+        "zh": "米粉、罗望子、鱼露、花生和豆芽在锅里快速平衡酸甜咸；点单时可选蛋、虾或豆腐。它常被当作街头菜，但各地做法差异很大。",
+        "en": "Rice noodles, tamarind, fish sauce, peanuts and beansprouts are balanced fast in the wok; choose egg, shrimp or tofu. It is street food, but every region makes it differently.",
+        "id": "Mi beras, asam, kecap ikan, kacang, dan tauge diseimbangkan cepat di wajan; pilih telur, udang, atau tahu. Ini makanan jalanan, tetapi tiap daerah berbeda."
+      },
+      "sourceId": "th_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "wat-arun",
+      "country": "TH",
+      "type": "place",
+      "name": {
+        "zh": "郑王庙",
+        "en": "Wat Arun",
+        "id": "Wat Arun"
+      },
+      "summary": {
+        "zh": "郑王庙的中央塔在昭披耶河西岸，是曼谷最上镜的日落点。",
+        "en": "Wat Arun's central prang on the Thonburi bank is Bangkok's most photogenic sunset spot.",
+        "id": "Prong utama Wat Arun di tepi Thonburi adalah spot matahari terbenam paling fotogenik di Bangkok."
+      },
+      "body": {
+        "zh": "塔身镶满彩色瓷片，可沿陡峭台阶登到中层。对岸的 Wat Pho 或河边码头是看日落的好位置；坐船比打车更稳。",
+        "en": "The prang is covered in coloured porcelain, with steep stairs to the middle level. Wat Pho opposite or a river pier are good sunset viewpoints; the boat is steadier than traffic.",
+        "id": "Prong dilapisi pecahan porselen warna, dengan tangga curam ke tingkat tengah. Wat Pho di seberang atau dermaga sungai adalah titik sunset yang baik; naik perahu lebih stabil."
+      },
+      "sourceId": "th_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "songkran",
+      "country": "TH",
+      "type": "festival",
+      "name": {
+        "zh": "泼水节",
+        "en": "Songkran",
+        "id": "Songkran"
+      },
+      "summary": {
+        "zh": "泼水节把整个泰国变成一场持续数天的水战。",
+        "en": "Songkran turns the whole country into a water fight for several days.",
+        "id": "Songkran mengubah seluruh Thailand menjadi perang air selama beberapa hari."
+      },
+      "body": {
+        "zh": "4 月 13–15 日前后，人们用清水浴佛、向长辈行滴水礼；街头则变成水枪战场。曼谷是最大现场，清迈更传统。",
+        "en": "Around 13–15 April, water is poured over Buddha images and elders' hands, while the streets become a water battle. Bangkok is the biggest scene; Chiang Mai is more traditional.",
+        "id": "Sekitar 13–15 April, air dituangkan ke patung Buddha dan tangan orang tua, sementara jalan menjadi medan perang air. Bangkok paling besar; Chiang Mai lebih tradisional."
+      },
+      "sourceId": "th_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "pho",
+      "country": "VN",
+      "type": "dish",
+      "name": {
+        "zh": "河粉",
+        "en": "Pho",
+        "id": "Pho"
+      },
+      "summary": {
+        "zh": "河粉是越南的日常底味，汤底决定一碗粉的层次。",
+        "en": "Pho is Vietnam's everyday baseline; the broth decides its depth.",
+        "id": "Pho adalah dasar keseharian Vietnam; kuahnya menentukan kedalamannya."
+      },
+      "body": {
+        "zh": "牛骨、八角、桂皮和鱼露熬汤，配生牛肉、河粉、香草与青柠。河内偏清汤原味，胡志明市更甜、配料更多。",
+        "en": "Beef bones, star anise, cinnamon and fish sauce make the broth, served with raw beef, rice noodles, herbs and lime. Hanoi keeps it clear; Ho Chi Minh City is sweeter and more loaded.",
+        "id": "Tulang sapi, pekak, kayu manis, dan kecap ikan menjadi kuah, disajikan dengan daging sapi mentah, mi beras, herba, dan jeruk nipis. Hanoi lebih bening; Ho Chi Minh lebih manis dan lengkap."
+      },
+      "sourceId": "vn_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "hoi-an",
+      "country": "VN",
+      "type": "place",
+      "name": {
+        "zh": "会安古城",
+        "en": "Hoi An Ancient Town",
+        "id": "Kota Tua Hoi An"
+      },
+      "summary": {
+        "zh": "会安的老城与灯笼，是越南中部最完整的时间切片。",
+        "en": "Hoi An's old town and lanterns are central Vietnam's most complete slice of time.",
+        "id": "Kota tua dan lampion Hoi An adalah potongan waktu paling utuh di Vietnam tengah."
+      },
+      "body": {
+        "zh": "15–19 世纪的贸易港留下会馆、木屋和日本廊桥；夜里灯笼倒映在秋盆河。古城核心步行区限制机动车，适合傍晚慢慢走。",
+        "en": "The 15th–19th century trading port left assembly halls, timber houses and the Japanese bridge; at night lanterns reflect in the Thu Bon. The core is largely car-free, made for an evening walk.",
+        "id": "Pelabuhan dagang abad 15–19 meninggalkan balai, rumah kayu, dan Jembatan Jepang; malamnya lampion memantul di Sungai Thu Bon. Inti kota hampir bebas mobil, cocok untuk jalan sore."
+      },
+      "sourceId": "unesco",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "tet",
+      "country": "VN",
+      "type": "festival",
+      "name": {
+        "zh": "春节（Tết）",
+        "en": "Tet",
+        "id": "Tet"
+      },
+      "summary": {
+        "zh": "春节（Tết）是越南一年中最重要的团聚与祭祖时刻。",
+        "en": "Tet is Vietnam's most important season for reunion and ancestral rites.",
+        "id": "Tet adalah masa terpenting di Vietnam untuk berkumpul dan menghormati leluhur."
+      },
+      "body": {
+        "zh": "家家清扫、贴春联、备年粽（bánh chưng），并到祠堂祭祖。节前返乡潮会让交通紧张，城市店铺也会连休数日。",
+        "en": "Homes are cleaned, red couplets hung, bánh chưng prepared and ancestral altars tended. The pre-Tet travel rush strains transport, and city shops close for days.",
+        "id": "Rumah dibersihkan, kertas merah dipasang, bánh chưng disiapkan, dan altar leluhur dirawat. Arus mudik sebelum Tet membuat transportasi padat, dan toko kota tutup beberapa hari."
+      },
+      "sourceId": "vn_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "chili-crab",
+      "country": "SG",
+      "type": "dish",
+      "name": {
+        "zh": "辣椒螃蟹",
+        "en": "Chili crab",
+        "id": "Kepiting cabai"
+      },
+      "summary": {
+        "zh": "辣椒螃蟹是新加坡湿市场文化里最著名的一道硬菜。",
+        "en": "Chili crab is the most famous heavy dish of Singapore's wet-market culture.",
+        "id": "Kepiting cabai adalah hidangan besar paling terkenal dari budaya pasar basah Singapura."
+      },
+      "body": {
+        "zh": "青蟹用番茄、辣椒、蛋液勾芡，常配炸馒头蘸汁。价格随蟹重浮动，点单先确认时价与重量。",
+        "en": "Mud crab is cooked in a tomato-chili gravy thickened with egg, usually with fried mantou for dipping. Prices move with crab weight, so confirm both before ordering.",
+        "id": "Kepiting bakau dimasak dalam saus tomat-cabai yang dikentalkan telur, biasanya dengan mantou goreng. Harga mengikuti bobot kepiting, jadi pastikan keduanya sebelum memesan."
+      },
+      "sourceId": "sg_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "marina-bay-sands",
+      "country": "SG",
+      "type": "place",
+      "name": {
+        "zh": "滨海湾金沙",
+        "en": "Marina Bay Sands",
+        "id": "Marina Bay Sands"
+      },
+      "summary": {
+        "zh": "三座塔楼托起一艘船，是新加坡最容易被认出的轮廓。",
+        "en": "Three towers carry a ship — Singapore's most recognisable silhouette.",
+        "id": "Tiga menara menopang kapal — siluet Singapura yang paling mudah dikenali."
+      },
+      "body": {
+        "zh": "空中花园观景台、ArtScience Museum 与滨海湾步道构成一组连续的城市景观。日落前上观景台，之后沿水岸走到 Gardens by the Bay。",
+        "en": "The SkyPark, ArtScience Museum and the bay promenade form one continuous urban scene. Go up before sunset, then walk the waterfront to Gardens by the Bay.",
+        "id": "SkyPark, ArtScience Museum, dan promenade teluk membentuk satu lanskap kota. Naik sebelum sunset, lalu jalan ke Gardens by the Bay."
+      },
+      "sourceId": "sg_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "chinese-new-year-sg",
+      "country": "SG",
+      "type": "festival",
+      "name": {
+        "zh": "新加坡春节",
+        "en": "Chinese New Year in Singapore",
+        "id": "Tahun Baru Tionghoa di Singapura"
+      },
+      "summary": {
+        "zh": "新加坡的春节，是牛车水灯海与组屋团圆饭同时发生。",
+        "en": "Chinese New Year here is Chinatown light-up and HDB reunion dinners at once.",
+        "id": "Tahun Baru Tionghoa di sini adalah lampu Chinatown dan makan malam reuni di HDB sekaligus."
+      },
+      "body": {
+        "zh": "牛车水年货市场、春到河畔和妆艺大游行是主要现场；组屋区也会挂灯笼。捞鱼生（lo hei）是本地春节餐桌上的固定动作。",
+        "en": "The Chinatown market, River Hongbao and Chingay are the main stages; HDB estates hang lanterns too. Lo hei, the raw-fish toss, is the fixed table ritual.",
+        "id": "Pasar Chinatown, River Hongbao, dan Chingay adalah panggung utama; kawasan HDB juga memasang lampion. Lo hei, lemparan ikan mentah, adalah ritual meja yang tetap."
+      },
+      "sourceId": "sg_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "adobo",
+      "country": "PH",
+      "type": "dish",
+      "name": {
+        "zh": "阿斗波",
+        "en": "Adobo",
+        "id": "Adobo"
+      },
+      "summary": {
+        "zh": "阿斗波是菲律宾最家常的一道菜，酸、咸、蒜香。",
+        "en": "Adobo is the Philippines' most home-cooked dish: sour, salty, garlicky.",
+        "id": "Adobo adalah hidangan rumahan paling khas Filipina: asam, asin, beraroma bawang."
+      },
+      "body": {
+        "zh": "鸡肉或猪肉用醋、酱油、蒜、月桂叶和黑胡椒炖到收汁；各岛做法不同，有的加椰奶或土豆。它常配白饭，是判断一家菲律宾餐馆的基准。",
+        "en": "Chicken or pork braises in vinegar, soy, garlic, bay and pepper until glossy; islands vary with coconut milk or potato. Served with rice, it is the benchmark of any Filipino kitchen.",
+        "id": "Ayam atau babi direbus dalam cuka, kecap, bawang, daun salam, dan lada hingga mengkilap; tiap pulau punya variasi. Disajikan dengan nasi, ini patokan dapur Filipina."
+      },
+      "sourceId": "ph_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "el-nido",
+      "country": "PH",
+      "type": "place",
+      "name": {
+        "zh": "爱妮岛",
+        "en": "El Nido",
+        "id": "El Nido"
+      },
+      "summary": {
+        "zh": "爱妮岛的海上石灰岩，是菲律宾海岛风景的极端版本。",
+        "en": "El Nido's limestone karsts are the extreme version of a Philippine island.",
+        "id": "Karst batu kapur El Nido adalah versi ekstrem pulau Filipina."
+      },
+      "body": {
+        "zh": "从 El Nido 镇出发跳岛，常见路线包括 Big Lagoon、Small Lagoon 和 Secret Beach。泻湖内禁止机动船，需换小艇或游泳进入。",
+        "en": "Island-hopping from town usually covers Big Lagoon, Small Lagoon and Secret Beach. Motorboats are barred inside the lagoons, so you switch to a small boat or swim.",
+        "id": "Island hopping dari kota biasanya mencakup Big Lagoon, Small Lagoon, dan Secret Beach. Perahu motor dilarang di laguna, jadi pindah ke perahu kecil atau berenang."
+      },
+      "sourceId": "ph_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "sinulog",
+      "country": "PH",
+      "type": "festival",
+      "name": {
+        "zh": "圣婴节",
+        "en": "Sinulog",
+        "id": "Sinulog"
+      },
+      "summary": {
+        "zh": "圣婴节（Sinulog）把宿务变成连续数日的鼓点与游行。",
+        "en": "Sinulog turns Cebu into days of drums and processions.",
+        "id": "Sinulog mengubah Cebu menjadi hari-hari penuh drum dan prosesi."
+      },
+      "body": {
+        "zh": "1 月第三个周日前后，队伍以传统 Sinulog 舞步前进，口号是 Viva Pit Señor。主游行和街头派对非常拥挤，需提前订住宿。",
+        "en": "Around the third Sunday of January, groups move in the traditional Sinulog step chanting Viva Pit Señor. The main parade and street parties are packed, so book lodging early.",
+        "id": "Sekitar Minggu ketiga Januari, kelompok bergerak dengan langkah Sinulog sambil menyerukan Viva Pit Señor. Parade dan pesta jalanan sangat padat, pesan penginapan lebih awal."
+      },
+      "sourceId": "ph_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "ambuyat",
+      "country": "BN",
+      "type": "dish",
+      "name": {
+        "zh": "安布雅",
+        "en": "Ambuyat",
+        "id": "Ambuyat"
+      },
+      "summary": {
+        "zh": "安布雅是文莱最独特的本地主食，黏稠、无味，全靠蘸酱。",
+        "en": "Ambuyat is Brunei's most distinctive staple: sticky, bland, entirely about the dip.",
+        "id": "Ambuyat adalah makanan pokok paling khas Brunei: lengket, tawar, dan bergantung pada saus."
+      },
+      "body": {
+        "zh": "用西米淀粉搅成透明胶状，用竹叉卷起蘸酸辣酱汁。它更像一种口感体验，常配鱼、蔬菜和参巴。",
+        "en": "Sago starch is stirred into a clear gel, twirled with a bamboo fork and dipped in a sour-spicy sauce. It is more texture than flavour, served with fish, vegetables and sambal.",
+        "id": "Pati sagu diaduk menjadi gel bening, digulung dengan garpu bambu dan dicelup saus asam-pedas. Lebih soal tekstur daripada rasa, disajikan dengan ikan, sayur, dan sambal."
+      },
+      "sourceId": "bn_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "omar-ali-mosque",
+      "country": "BN",
+      "type": "place",
+      "name": {
+        "zh": "奥马尔·阿里·赛义夫丁清真寺",
+        "en": "Omar Ali Saifuddien Mosque",
+        "id": "Masjid Omar Ali Saifuddien"
+      },
+      "summary": {
+        "zh": "奥马尔·阿里·赛义夫丁清真寺是斯里巴加湾的水上地标。",
+        "en": "The Omar Ali Saifuddien Mosque is Bandar Seri Begawan's landmark on the water.",
+        "id": "Masjid Omar Ali Saifuddien adalah landmark Bandar Seri Begawan di atas air."
+      },
+      "body": {
+        "zh": "金顶、白色大理石和人工湖倒影构成文莱最熟悉的画面。非礼拜时间可参观，着装需遮盖手臂和腿。",
+        "en": "A gold dome, white marble and a reflecting lagoon make Brunei's most familiar image. Non-Muslims may visit outside prayer times; cover arms and legs.",
+        "id": "Kubah emas, marmer putih, dan laguna pantul membentuk citra Brunei yang paling dikenal. Non-Muslim boleh berkunjung di luar waktu salat; tutup lengan dan kaki."
+      },
+      "sourceId": "bn_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "hari-raya",
+      "country": "BN",
+      "type": "festival",
+      "name": {
+        "zh": "开斋节",
+        "en": "Hari Raya Aidilfitri",
+        "id": "Hari Raya Aidilfitri"
+      },
+      "summary": {
+        "zh": "开斋节是文莱一年中最重要的家庭与王室公开活动。",
+        "en": "Hari Raya is Brunei's most important season of family and palace openness.",
+        "id": "Hari Raya adalah musim terpenting Brunei untuk keluarga dan keterbukaan istana."
+      },
+      "body": {
+        "zh": "斋月结束后，民众开放家门接待亲友，王宫 Istana Nurul Iman 也会在特定日期开放。街头与商场装饰以绿色和金色为主。",
+        "en": "After Ramadan, homes open to visitors and the Istana Nurul Iman opens on set days. Streets and malls turn green and gold.",
+        "id": "Setelah Ramadan, rumah terbuka untuk tamu dan Istana Nurul Iman dibuka pada hari tertentu. Jalan dan mal bernuansa hijau dan emas."
+      },
+      "sourceId": "bn_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "fish-amok",
+      "country": "KH",
+      "type": "dish",
+      "name": {
+        "zh": "阿莫克鱼",
+        "en": "Fish amok",
+        "id": "Ikan amok"
+      },
+      "summary": {
+        "zh": "阿莫克鱼是柬埔寨最常被点名的国菜，椰浆与香茅的柔香。",
+        "en": "Fish amok is Cambodia's most named national dish: coconut and lemongrass, softly.",
+        "id": "Ikan amok adalah hidangan nasional Kamboja yang paling sering disebut: kelapa dan serai yang lembut."
+      },
+      "body": {
+        "zh": "鱼肉裹以 kroeung 香料酱、椰浆和蛋，用香蕉叶蒸熟。它不像泰国咖喱那么辣，更适合配白饭慢慢吃。",
+        "en": "Fish is folded into kroeung paste, coconut milk and egg, then steamed in banana leaf. It is milder than a Thai curry and made to eat slowly with rice.",
+        "id": "Ikan dilumuri pasta kroeung, santan, dan telur, lalu dikukus dalam daun pisang. Lebih lembut daripada kari Thailand dan cocok dimakan perlahan dengan nasi."
+      },
+      "sourceId": "kh_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "angkor-wat",
+      "country": "KH",
+      "type": "place",
+      "name": {
+        "zh": "吴哥窟",
+        "en": "Angkor Wat",
+        "id": "Angkor Wat"
+      },
+      "summary": {
+        "zh": "吴哥窟是柬埔寨的国家象征，也是东南亚最庞大的宗教建筑群。",
+        "en": "Angkor Wat is Cambodia's national symbol and Southeast Asia's largest religious complex.",
+        "id": "Angkor Wat adalah simbol nasional Kamboja dan kompleks religius terbesar di Asia Tenggara."
+      },
+      "body": {
+        "zh": "12 世纪由苏耶跋摩二世兴建，最初供奉毗湿奴，后转为佛教。日出常在小池边拍摄，但真正值得留时间的是回廊浮雕与外围寺庙。",
+        "en": "Built in the 12th century under Suryavarman II, it began as a Vishnu temple and became Buddhist. Sunrise is shot by the reflecting pool, but the bas-reliefs and outer temples deserve the time.",
+        "id": "Dibangun abad ke-12 di bawah Suryavarman II, awalnya untuk Wisnu lalu menjadi Buddha. Sunrise difoto di kolam pantul, tetapi relief dan pura luar layak diberi waktu."
+      },
+      "sourceId": "unesco",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "khmer-new-year",
+      "country": "KH",
+      "type": "festival",
+      "name": {
+        "zh": "高棉新年",
+        "en": "Khmer New Year",
+        "id": "Tahun Baru Khmer"
+      },
+      "summary": {
+        "zh": "高棉新年在 4 月，把浴佛、堆沙塔和家庭团聚放在一起。",
+        "en": "Khmer New Year in April combines bathing Buddha, sand mounds and family.",
+        "id": "Tahun Baru Khmer di April menggabungkan mandi Buddha, gundukan pasir, dan keluarga."
+      },
+      "body": {
+        "zh": "金边和暹粒的寺庙会挤满人，年轻人回乡下探亲。节日期间部分店铺休息，交通也会更拥挤。",
+        "en": "Temples in Phnom Penh and Siem Reap fill up as young people return to the provinces. Some shops close and transport gets busier.",
+        "id": "Pura di Phnom Penh dan Siem Reap penuh saat anak muda pulang kampung. Sebagian toko tutup dan transportasi lebih padat."
+      },
+      "sourceId": "kh_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "larb",
+      "country": "LA",
+      "type": "dish",
+      "name": {
+        "zh": "拉普",
+        "en": "Larb",
+        "id": "Larb"
+      },
+      "summary": {
+        "zh": "拉普是老挝的国菜级沙拉，酸、辣、香草和烤米香。",
+        "en": "Larb is Laos at national-dish level: sour, hot, herby, toasted-rice fragrant.",
+        "id": "Larb adalah hidangan nasional Laos: asam, pedas, beraroma herba dan beras sangrai."
+      },
+      "body": {
+        "zh": "碎肉（猪、牛或鸡）与鱼露、青柠、辣椒、薄荷和烤米粉拌在一起。它常配糯米饭和生菜，口感比看起来更清爽。",
+        "en": "Minced pork, beef or chicken is tossed with fish sauce, lime, chili, mint and toasted rice powder. Served with sticky rice and lettuce, it is lighter than it looks.",
+        "id": "Daging cincang dicampur kecap ikan, jeruk nipis, cabai, mint, dan bubuk beras sangrai. Disajikan dengan ketan dan selada, terasa lebih ringan dari penampilannya."
+      },
+      "sourceId": "la_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "luang-prabang",
+      "country": "LA",
+      "type": "place",
+      "name": {
+        "zh": "琅勃拉邦",
+        "en": "Luang Prabang",
+        "id": "Luang Prabang"
+      },
+      "summary": {
+        "zh": "琅勃拉邦的清晨布施，是老挝最安静也最日常的仪式。",
+        "en": "The morning alms round in Luang Prabang is Laos at its quietest and most everyday.",
+        "id": "Pemberian sedekah pagi di Luang Prabang adalah Laos yang paling tenang dan sehari-hari."
+      },
+      "body": {
+        "zh": "天刚亮，僧人沿街托钵，信众跪坐布施糯米饭。游客可远观，但不要用闪光灯、不要挡住队伍，也不要购买“布施套餐”。",
+        "en": "At first light monks walk for alms and locals kneel with sticky rice. Visitors may watch from a distance, but should not use flash, block the line or buy “alms packages”.",
+        "id": "Saat fajar para biksu berjalan menerima sedekah dan warga berlutut dengan ketan. Pengunjung boleh melihat dari jauh, tetapi jangan memakai flash, menghalangi, atau membeli “paket sedekah”."
+      },
+      "sourceId": "unesco",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "boun-pi-mai",
+      "country": "LA",
+      "type": "festival",
+      "name": {
+        "zh": "泼水节（Boun Pi Mai）",
+        "en": "Boun Pi Mai",
+        "id": "Boun Pi Mai"
+      },
+      "summary": {
+        "zh": "泼水节（Boun Pi Mai）是老挝的新年，也是全年最热的返乡季。",
+        "en": "Boun Pi Mai is the Lao new year and the hottest homecoming season of the year.",
+        "id": "Boun Pi Mai adalah tahun baru Laos dan musim pulang kampung terpadat."
+      },
+      "body": {
+        "zh": "4 月中旬，寺庙浴佛、家人泼水祝福；琅勃拉邦还有选美和游行。城市交通与住宿会紧张，提前订房。",
+        "en": "In mid-April, temples bathe Buddha images and families pour water blessings; Luang Prabang adds beauty contests and processions. Transport and rooms tighten, so book ahead.",
+        "id": "Pertengahan April, pura memandikan patung Buddha dan keluarga menuang air berkat; Luang Prabang menambah kontes dan prosesi. Transportasi dan kamar mengetat, pesan lebih awal."
+      },
+      "sourceId": "la_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "mohinga",
+      "country": "MM",
+      "type": "dish",
+      "name": {
+        "zh": "鱼汤米线",
+        "en": "Mohinga",
+        "id": "Mohinga"
+      },
+      "summary": {
+        "zh": "鱼汤米线是缅甸的国民早餐，也是街头最稳定的一碗。",
+        "en": "Mohinga is Myanmar's national breakfast and the most reliable bowl on the street.",
+        "id": "Mohinga adalah sarapan nasional Myanmar dan semangkuk paling andal di jalan."
+      },
+      "body": {
+        "zh": "鱼汤以姜黄、香茅、鱼露和豆粉熬稠，配米线、炸豆饼和水煮蛋。清晨摊档最地道，午后可能卖完。",
+        "en": "Fish broth is thickened with turmeric, lemongrass, fish sauce and chickpea flour, served with noodles, fritters and egg. Morning stalls are best; it may sell out by afternoon.",
+        "id": "Kuah ikan dikentalkan dengan kunyit, serai, kecap ikan, dan tepung buncis, disajikan dengan mi, gorengan, dan telur. Warung pagi paling enak; sore bisa habis."
+      },
+      "sourceId": "mm_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "bagan",
+      "country": "MM",
+      "type": "place",
+      "name": {
+        "zh": "蒲甘",
+        "en": "Bagan",
+        "id": "Bagan"
+      },
+      "summary": {
+        "zh": "蒲甘的佛塔群在日出时从雾里出现，是缅甸最著名的画面。",
+        "en": "Bagan's pagodas emerge from mist at sunrise — Myanmar's most famous image.",
+        "id": "Pagoda Bagan muncul dari kabut saat matahari terbit — citra Myanmar paling terkenal."
+      },
+      "body": {
+        "zh": "11–13 世纪的佛教都城留下数千座塔寺；如今不能随意登塔，需在指定观景点看日出。旱季（11–2 月）能见度最好。",
+        "en": "The 11th–13th century Buddhist capital left thousands of temples; climbing is now restricted, so use designated viewpoints. The dry season (Nov–Feb) has the clearest air.",
+        "id": "Ibu kota Buddha abad 11–13 meninggalkan ribuan pura; memanjat kini dibatasi, gunakan titik pandang resmi. Musim kering (Nov–Feb) paling cerah."
+      },
+      "sourceId": "unesco",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "thingyan",
+      "country": "MM",
+      "type": "festival",
+      "name": {
+        "zh": "泼水节（Thingyan）",
+        "en": "Thingyan",
+        "id": "Thingyan"
+      },
+      "summary": {
+        "zh": "泼水节（Thingyan）是缅甸的新年，也是一场全城的水战。",
+        "en": "Thingyan is Myanmar's new year and a city-wide water fight.",
+        "id": "Thingyan adalah tahun baru Myanmar dan perang air seluruh kota."
+      },
+      "body": {
+        "zh": "4 月中旬，人们用清水洗佛、向长辈行礼；街头则有泼水台和音乐。近年局势与旅行限制需出发前查官方信息。",
+        "en": "In mid-April, water is poured over Buddha images and elders are honoured; streets add water stages and music. Check current travel advisories before going.",
+        "id": "Pertengahan April, air dituangkan ke patung Buddha dan orang tua dihormati; jalan menambah panggung air dan musik. Cek imbauan perjalanan terbaru sebelum berangkat."
+      },
+      "sourceId": "mm_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "bangkok",
+      "country": "TH",
+      "type": "city",
+      "name": {
+        "zh": "曼谷",
+        "en": "Bangkok",
+        "id": "Bangkok"
+      },
+      "summary": {
+        "zh": "泰国最像首都的首都：寺庙、夜市和购物中心挤在同一张地图上。",
+        "en": "Thailand's most capital-like capital: temples, night markets and malls on one map.",
+        "id": "Ibu kota yang paling terasa ibu kota: pura, pasar malam, dan mal di satu peta."
+      },
+      "body": {
+        "zh": "BTS 和 MRT 能绕开最严重的堵车；老城靠船和步行，暹罗商圈靠轨道。第一次来可以把寺庙放早晨、夜市放晚上，中间留给空调和咖啡。",
+        "en": "The BTS and MRT bypass the worst traffic; the old town works by boat and foot, Siam by rail. Put temples in the morning and markets at night, with air-conditioning and coffee in between.",
+        "id": "BTS dan MRT menghindari macet terburuk; kota tua cocok dengan perahu dan jalan kaki, Siam dengan kereta. Taruh pura di pagi hari, pasar malam di malam hari."
+      },
+      "sourceId": "th_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "hanoi",
+      "country": "VN",
+      "type": "city",
+      "name": {
+        "zh": "河内",
+        "en": "Hanoi",
+        "id": "Hanoi"
+      },
+      "summary": {
+        "zh": "老城、还剑湖和一碗河粉，构成越南最密集的日常。",
+        "en": "Old Quarter, Hoan Kiem Lake and a bowl of pho: Vietnam's densest everyday.",
+        "id": "Kota Tua, Danau Hoan Kiem, dan semangkuk pho: keseharian Vietnam yang paling padat."
+      },
+      "body": {
+        "zh": "老城适合步行，但过马路要匀速、不要突然退；还剑湖清晨有晨练，晚上有夜市。机场到市区距离不短，预留一小时以上。",
+        "en": "The Old Quarter is walkable, but cross at a steady pace and never step back; Hoan Kiem has exercise at dawn and a night market later. The airport is not close—allow over an hour.",
+        "id": "Kota Tua bisa dijelajahi kaki, tetapi menyeberang dengan langkah tetap dan jangan mundur; Hoan Kiem punya senam pagi dan pasar malam. Bandara cukup jauh—sisakan lebih dari satu jam."
+      },
+      "sourceId": "vn_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "kuala-lumpur",
+      "country": "MY",
+      "type": "city",
+      "name": {
+        "zh": "吉隆坡",
+        "en": "Kuala Lumpur",
+        "id": "Kuala Lumpur"
+      },
+      "summary": {
+        "zh": "双子塔、老街区与多元厨房，把马来西亚压缩进一座城。",
+        "en": "Petronas, old quarters and mixed kitchens compress Malaysia into one city.",
+        "id": "Petronas, kawasan lama, dan dapur beragam memadatkan Malaysia dalam satu kota."
+      },
+      "body": {
+        "zh": "轻轨和地铁覆盖主要商圈，但换乘不如新加坡顺；老城区适合步行。双子塔观景台和 Batu Caves 最好错峰，午后雷雨很常见。",
+        "en": "Rail covers the main districts but transfers are less smooth than Singapore; the old core is walkable. Time the towers and Batu Caves away from peaks, and expect afternoon storms.",
+        "id": "Kereta melayani distrik utama tetapi transitnya tidak semulus Singapura; pusat lama cocok jalan kaki. Atur waktu Menara dan Batu Caves di luar jam ramai, waspadai hujan sore."
+      },
+      "sourceId": "my_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "singapore",
+      "country": "SG",
+      "type": "city",
+      "name": {
+        "zh": "新加坡",
+        "en": "Singapore",
+        "id": "Singapura"
+      },
+      "summary": {
+        "zh": "一座用规划把热带、移民和金融装进城市国家的岛。",
+        "en": "An island city-state that planned tropical heat, migration and finance into one grid.",
+        "id": "Negara kota pulau yang merencanakan panas tropis, migrasi, dan finansial dalam satu jaringan."
+      },
+      "body": {
+        "zh": "MRT 几乎能到所有主要区域，EZ-Link/银行卡直接刷；步行加遮雨连廊，午后阵雨也不怕。小贩中心先找排队最短的摊，再找座位。",
+        "en": "The MRT reaches almost everywhere and takes contactless cards; covered walkways make afternoon showers manageable. At hawker centres, find the shortest queue first, then a seat.",
+        "id": "MRT menjangkau hampir semua area dan menerima kartu nirsentuh; lorong beratap membantu saat hujan sore. Di hawker centre, cari antrean terpendek dulu, lalu tempat duduk."
+      },
+      "sourceId": "sg_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "jakarta",
+      "country": "ID",
+      "type": "city",
+      "name": {
+        "zh": "雅加达",
+        "en": "Jakarta",
+        "id": "Jakarta"
+      },
+      "summary": {
+        "zh": "东南亚最庞大的都市之一：堵车、商场、街头摊和旧港并存。",
+        "en": "One of Southeast Asia's largest metros: traffic, malls, street stalls and the old port together.",
+        "id": "Salah satu metropolis terbesar Asia Tenggara: macet, mal, lapak jalanan, dan pelabuhan lama bersama."
+      },
+      "body": {
+        "zh": "MRT 和 TransJakarta 能绕开一部分堵车，但跨区通行仍要留足时间；Grab/Gojek 比路边拦车透明。老城 Kota Tua 适合半天，商场是本地人的日常客厅。",
+        "en": "The MRT and TransJakarta avoid some traffic, but cross-city trips still need buffer time; Grab/Gojek is more transparent than hailing. Kota Tua suits a half day; malls are the local living room.",
+        "id": "MRT dan TransJakarta menghindari sebagian macet, tetapi perjalanan lintas kota tetap butuh waktu; Grab/Gojek lebih transparan. Kota Tua cocok setengah hari; mal adalah ruang tamu warga."
+      },
+      "sourceId": "id_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "manila",
+      "country": "PH",
+      "type": "city",
+      "name": {
+        "zh": "马尼拉",
+        "en": "Manila",
+        "id": "Manila"
+      },
+      "summary": {
+        "zh": "西班牙老城、巨型商场和吉普尼，把菲律宾的层次摊开。",
+        "en": "Spanish Intramuros, mega-malls and jeepneys lay out the layers of the Philippines.",
+        "id": "Intramuros Spanyol, mal raksasa, dan jeepney membentangkan lapisan Filipina."
+      },
+      "body": {
+        "zh": "Intramuros 适合步行，但跨区移动容易被堵车拖慢；轻轨覆盖有限。机场航站楼之间距离远，转机至少留三小时，并确认航站楼。",
+        "en": "Intramuros is walkable, but cross-city trips stall in traffic and rail coverage is limited. Airport terminals are far apart; allow three hours for connections and confirm the terminal.",
+        "id": "Intramuros cocok jalan kaki, tetapi perjalanan lintas kota tersendat dan jangkauan kereta terbatas. Terminal bandara berjauhan; sisakan tiga jam untuk transit dan pastikan terminalnya."
+      },
+      "sourceId": "ph_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "phnom-penh",
+      "country": "KH",
+      "type": "city",
+      "name": {
+        "zh": "金边",
+        "en": "Phnom Penh",
+        "id": "Phnom Penh"
+      },
+      "summary": {
+        "zh": "湄公河与洞里萨河交汇处的首都，皇宫和伤痕记忆并置。",
+        "en": "The capital where the Mekong and Tonle Sap meet, royal palace and painful memory side by side.",
+        "id": "Ibu kota pertemuan Mekong dan Tonle Sap, istana dan memori kelam berdampingan."
+      },
+      "body": {
+        "zh": "皇宫、河岸和中央市场可以一天走完；Tuol Sleng 与 Choeung Ek 需要更安静的时间。市区 tuk-tuk 便宜，但上车前确认价格或使用应用。",
+        "en": "The palace, riverside and Central Market fit one day; Tuol Sleng and Choeung Ek need quieter time. City tuk-tuks are cheap—agree the fare or use an app before boarding.",
+        "id": "Istana, tepi sungai, dan Pasar Sentral cukup sehari; Tuol Sleng dan Choeung Ek butuh waktu tenang. Tuk-tuk kota murah—sepakat harga atau pakai aplikasi sebelum naik."
+      },
+      "sourceId": "kh_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "vientiane",
+      "country": "LA",
+      "type": "city",
+      "name": {
+        "zh": "万象",
+        "en": "Vientiane",
+        "id": "Vientiane"
+      },
+      "summary": {
+        "zh": "湄公河边的慢首都：寺庙、夜市和法式旧街都不着急。",
+        "en": "A slow capital by the Mekong: temples, night market and old French streets in no hurry.",
+        "id": "Ibu kota lambat di tepi Mekong: pura, pasar malam, dan jalan lama Prancis tanpa tergesa."
+      },
+      "body": {
+        "zh": "市区不大，步行和自行车就能覆盖主要寺庙与河岸；夜市沿湄公河展开。去琅勃拉邦可坐夜巴或火车，火车票要提前买。",
+        "en": "The centre is small enough for walking and bicycles, covering the main temples and riverfront; the night market runs along the Mekong. For Luang Prabang, book the train or night bus ahead.",
+        "id": "Pusat kota cukup kecil untuk jalan kaki dan sepeda, mencakup pura utama dan tepi sungai; pasar malam di sepanjang Mekong. Untuk Luang Prabang, pesan kereta atau bus malam lebih awal."
+      },
+      "sourceId": "la_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "yangon",
+      "country": "MM",
+      "type": "city",
+      "name": {
+        "zh": "仰光",
+        "en": "Yangon",
+        "id": "Yangon"
+      },
+      "summary": {
+        "zh": "大金塔、殖民旧楼和环线火车，构成缅甸最密集的城市切片。",
+        "en": "Shwedagon, colonial blocks and the circle line make Myanmar's densest urban slice.",
+        "id": "Shwedagon, bangunan kolonial, dan kereta lingkar membentuk potongan kota terpadat Myanmar."
+      },
+      "body": {
+        "zh": "大金塔最好在傍晚去，预留脱鞋和安检时间；环线火车适合看城外日常，但车况旧、耗时。市区堵车，过马路要耐心。",
+        "en": "Go to Shwedagon in the late afternoon and allow time for shoes-off and security; the circle line shows everyday outskirts, but is old and slow. Traffic is heavy—cross roads patiently.",
+        "id": "Datang ke Shwedagon sore hari dan sisakan waktu untuk lepas alas kaki serta pemeriksaan; kereta lingkar menunjukkan pinggiran sehari-hari, tetapi tua dan lambat. Lalu lintas padat—menyeberang dengan sabar."
+      },
+      "sourceId": "mm_tourism",
+      "asOf": "2026-11-30"
+    },
+    {
+      "id": "bandar-seri-begawan",
+      "country": "BN",
+      "type": "city",
+      "name": {
+        "zh": "斯里巴加湾市",
+        "en": "Bandar Seri Begawan",
+        "id": "Bandar Seri Begawan"
+      },
+      "summary": {
+        "zh": "文莱的首都，清真寺、水村和安静到有点不真实的街道。",
+        "en": "Brunei's capital: mosque, water village and streets quiet enough to feel unreal.",
+        "id": "Ibu kota Brunei: masjid, kampung air, dan jalan yang sunyi hingga terasa tidak nyata."
+      },
+      "body": {
+        "zh": "清真寺和水村可以半天看完，晚上沿河散步；市内公交班次少，打车/Grab 更实际。周五中午礼拜时段，部分店铺会短暂关门。",
+        "en": "The mosque and water village fit a half day, with an evening walk by the river; city buses are infrequent, so taxis or Grab are more practical. Some shops close briefly around Friday midday prayers.",
+        "id": "Masjid dan kampung air cukup setengah hari, lalu jalan sore di tepi sungai; bus kota jarang, jadi taksi atau Grab lebih praktis. Sebagian toko tutup sebentar saat salat Jumat."
+      },
+      "sourceId": "bn_tourism",
+      "asOf": "2026-11-30"
     }
   ]
 }
