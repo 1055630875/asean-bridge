@@ -90,8 +90,8 @@ const ALIASES: Record<string, string> = {
 const DOMAIN_KEYWORDS: Record<string, string[]> = {
   food: ["美食", "吃", "菜", "街头", "辣", "food", "eat", "dish", "street", "kuliner", "makan", "pedas", "hidangan", "masakan", "khas", "早餐", "早饭", "甜点", "甜品", "饮食", "忌口", "清真", "breakfast", "dessert", "dietary", "halal", "vegetarian", "sarapan", "manis"],
   places: ["景点", "玩", "城市", "遗产", "风景", "季节", "什么时候", "必去", "地方", "去哪", "place", "visit", "heritage", "season", "destinasi", "wisata", "kota", "tempat"],
-  culture: ["文化", "人文", "习俗", "礼仪", "节日", "节庆", "节", "泼水节", "水灯节", "开斋节", "宗教", "culture", "custom", "festival", "etiquette", "songkran", "budaya", "adat", "agama"],
-  travel: ["货币", "交通", "小费", "英语", "实用", "currency", "transport", "tipping", "english", "practical", "uang", "transportasi"],
+  culture: ["文化", "人文", "习俗", "礼仪", "节日", "节庆", "节", "泼水节", "水灯节", "开斋节", "宗教", "culture", "custom", "festival", "etiquette", "songkran", "budaya", "adat", "agama", "语言", "language", "bahasa"],
+  travel: ["货币", "交通", "小费", "英语", "实用", "currency", "transport", "tipping", "english", "practical", "uang", "transportasi", "首都", "capital", "ibu kota"],
 };
 
 const KEY_HINTS: Record<string, string[]> = {
@@ -103,6 +103,8 @@ const KEY_HINTS: Record<string, string[]> = {
   dessert: ["甜点", "甜品", "dessert", "hidangan manis", "manis"],
   dietary: ["禁忌", "忌口", "饮食", "清真", "素食", "dietary", "halal", "vegetarian", "babi", "pork"],
   currency: ["货币", "钱", "currency", "uang", "mata uang"],
+  capital: ["首都", "首府", "capital", "ibu kota"],
+  language: ["语言", "说什么话", "language", "bahasa"],
   english: ["英语", "english", "bahasa inggris"],
   transport: ["交通", "怎么去", "transport", "transportasi"],
   connect: ["网络", "插座", "sim", "wifi", "internet", "colokan"],
@@ -120,6 +122,7 @@ const KEY_HINTS: Record<string, string[]> = {
 const PREFERRED = new Set([
   "signature", "spice", "street", "landmark", "season",
   "festival", "greeting", "transport", "breakfast", "dessert", "dietary",
+  "capital", "language",
 ]);
 
 const ASEAN_WORDS = ["东盟", "东南亚", "asean", "southeast asia", "asia tenggara"];

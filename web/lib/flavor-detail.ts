@@ -41,10 +41,14 @@ export const FLAVOR_DETAIL: DetailMap = {
       "节庆是当地人的宗教、家庭和社区时间，不是表演。日期每年会变，提前核对官方日历；拍游行站外围，泼水节保护手机和护照，佛寺区域通常禁止水战。",
     "culture.greeting": () =>
       "问候常伴随微笑、点头或双手合十，不是直接进入正题。先问候长辈或主人，再递名片、礼物；用右手递接，学一句当地语言的谢谢会更自然。",
+    "culture.language": () =>
+      "语言不只是单词表：先学问候、谢谢、多少钱和不要辣，点单和问路会顺很多。城市旅游区英语可用，乡镇和市场更依赖翻译软件与地址截图。",
     "culture.dress": () =>
       "肩膀、膝盖和脚通常是重点。带一条围巾或长裤进宗教场所；海边可以轻便，但进庙、进宫和正式餐厅要换一套，泳装不要带进街区。",
     "travel.currency": () =>
       "小额现金和电子支付都准备：路边摊、市场、乡村交通不一定收卡。换汇看汇率和手续费，ATM 注意发卡行和当地银行的双重费用；现金分开放。",
+    "travel.capital": () =>
+      "首都是签证、机票和入境卡上的标准答案，但它不一定是你落地或停留的城市。订行程时先确认抵达城市与首都的关系，别把“飞到首都”当成默认选项。",
     "travel.english": () =>
       "旅游区够用，离开主街就备好翻译和地址截图。把酒店地址、目的地和“多少钱”写成当地文字；离线包先下好，重要电话截图保存。",
     "travel.tipping": () =>
@@ -89,10 +93,14 @@ export const FLAVOR_DETAIL: DetailMap = {
       "Festivals are religious, family and community time, not a performance. Dates move each year, so check the official calendar; watch processions from the edge, protect phone and passport at water festivals, and respect temple no-splash zones.",
     "culture.greeting": () =>
       "A greeting often comes with a smile, nod or palms together rather than straight to business. Greet elders or the host first, then offer cards or gifts with the right hand; one local thank-you goes a long way.",
+    "culture.language": () =>
+      "Language is more than vocabulary: learn hello, thank you, how much and no chili, and ordering and directions get easier. English works in tourist areas; towns and markets rely more on translation apps and address screenshots.",
     "culture.dress": () =>
       "Shoulders, knees and feet are usually the focus. Carry a scarf or long trousers for religious sites; beachwear is fine by the water, but temples, palaces and formal restaurants expect a change, and swimwear stays off the street.",
     "travel.currency": () =>
       "Carry some cash and a card: street stalls, markets and rural transport may not accept cards. Compare exchange rate and fee, watch double ATM charges, and split cash between bags rather than keeping it all with your passport.",
+    "travel.capital": () =>
+      "The capital is the standard answer on visas, tickets and arrival forms, but it may not be where you land or stay. Check how your arrival city relates to the capital rather than assuming they are the same.",
     "travel.english": () =>
       "Fine in tourist areas; outside the main street, keep translation and address screenshots ready. Write the hotel address, destination and “how much” in local script; download offline packs and save key phone numbers.",
     "travel.tipping": () =>
@@ -137,10 +145,14 @@ export const FLAVOR_DETAIL: DetailMap = {
       "Festival adalah waktu religi, keluarga dan komunitas, bukan pertunjukan. Tanggal berubah tiap tahun, jadi cek kalender resmi; tonton prosesi dari tepi, lindungi ponsel dan paspor saat festival air, dan hormati zona tanpa cipratan di pura.",
     "culture.greeting": () =>
       "Sapaan sering disertai senyum, angguk atau telapak bertemu, bukan langsung ke urusan. Sapa orang tua atau tuan rumah dulu, lalu beri kartu atau hadiah dengan tangan kanan; satu terima kasih lokal sangat membantu.",
+    "culture.language": () =>
+      "Bahasa bukan sekadar kosakata: pelajari halo, terima kasih, berapa harganya, dan tidak pedas, maka memesan dan bertanya arah jadi lebih mudah. Inggris berguna di area wisata; kota kecil dan pasar lebih bergantung pada aplikasi terjemahan.",
     "culture.dress": () =>
       "Bahu, lutut dan kaki biasanya menjadi fokus. Bawa selendang atau celana panjang untuk tempat ibadah; pakaian pantai boleh di tepi air, tetapi pura, istana dan restoran formal mengharapkan ganti, dan pakaian renang tetap di luar jalan.",
     "travel.currency": () =>
       "Bawa uang tunai kecil dan kartu: lapak jalanan, pasar dan transportasi desa belum tentu menerima kartu. Bandingkan kurs dan biaya, waspadai biaya ganda ATM, dan pisahkan uang tunai antar tas, jangan semua dengan paspor.",
+    "travel.capital": () =>
+      "Ibu kota adalah jawaban standar di visa, tiket, dan formulir kedatangan, tetapi belum tentu kota tempat Anda mendarat atau menginap. Periksa hubungan kota kedatangan dengan ibu kota, jangan anggap keduanya sama.",
     "travel.english": () =>
       "Cukup di area wisata; di luar jalan utama, siapkan terjemahan dan tangkapan alamat. Tulis alamat hotel, tujuan dan “berapa harganya” dalam aksara lokal; unduh paket offline dan simpan nomor penting.",
     "travel.tipping": () =>

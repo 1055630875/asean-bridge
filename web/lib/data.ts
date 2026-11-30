@@ -256,9 +256,9 @@ export const DOMAINS: Domain[] = [
     code: "culture",
     name: L("人文与习俗", "Culture & customs", "Budaya & adat"),
     blurb: L(
-      "信仰、礼仪、节庆",
-      "Faith, etiquette, festivals",
-      "Kepercayaan, etiket, festival",
+      "信仰、礼仪、节庆、语言",
+      "Faith, etiquette, festivals, language",
+      "Kepercayaan, etiket, festival, bahasa",
     ),
     icon: "culture",
   },
@@ -266,9 +266,9 @@ export const DOMAINS: Domain[] = [
     code: "travel",
     name: L("旅行实用", "Travel essentials", "Praktis"),
     blurb: L(
-      "货币、语言、小费",
-      "Currency, language, tipping",
-      "Mata uang, bahasa, tip",
+      "首都、货币、小费",
+      "Capital, currency, tipping",
+      "Ibu kota, mata uang, tip",
     ),
     icon: "travel",
   },
@@ -387,8 +387,18 @@ export const DOMAIN_ROWS: Record<string, Row[]> = {
       label: L("着装与禁忌", "Dress & taboos", "Busana & pantangan"),
       kind: "text",
     },
+    {
+      key: "language",
+      label: L("主要语言", "Main language", "Bahasa utama"),
+      kind: "text",
+    },
   ],
   travel: [
+    {
+      key: "capital",
+      label: L("首都", "Capital", "Ibu kota"),
+      kind: "text",
+    },
     {
       key: "currency",
       label: L("货币", "Currency", "Mata uang"),
@@ -817,6 +827,28 @@ export const FACTS: Record<string, Fact> = {
   "MM:food:breakfast": f("Mohinga 鱼汤米线、e kya kway 油条、laphet thoke", "Mohinga, e kya kway, laphet thoke", "Mohinga, e kya kway, laphet thoke", undefined, "2026-11-30", "mm_tourism"),
   "MM:food:dessert": f("Shwe yin aye、moun 米糕、棕榈糖甜点", "Shwe yin aye, moun, jaggery sweets", "Shwe yin aye, moun, manisan gula palem", undefined, "2026-11-30", "mm_tourism"),
   "MM:food:dietary": f("佛教为主；部分民族/地区有清真；猪肉并非普遍。素食说 no meat / no fish sauce", "Mostly Buddhist; halal options exist in some communities; pork is not universal. Ask for no meat or fish sauce.", "Mayoritas Buddha; ada pilihan halal di sebagian komunitas; babi tidak universal. Minta tanpa daging atau kecap ikan.", undefined, "2026-11-30", "mm_tourism"),
+
+  /* Country basics: capital + main language */
+  "ID:travel:capital": f("雅加达", "Jakarta", "Jakarta", undefined, "2026-11-30", "id_tourism"),
+  "ID:culture:language": f("印尼语（Bahasa Indonesia）", "Indonesian (Bahasa Indonesia)", "Bahasa Indonesia", undefined, "2026-11-30", "id_tourism"),
+  "MY:travel:capital": f("吉隆坡", "Kuala Lumpur", "Kuala Lumpur", undefined, "2026-11-30", "my_tourism"),
+  "MY:culture:language": f("马来语（Bahasa Melayu）", "Malay (Bahasa Melayu)", "Bahasa Melayu", undefined, "2026-11-30", "my_tourism"),
+  "TH:travel:capital": f("曼谷", "Bangkok", "Bangkok", undefined, "2026-11-30", "th_tourism"),
+  "TH:culture:language": f("泰语", "Thai", "Bahasa Thailand", undefined, "2026-11-30", "th_tourism"),
+  "VN:travel:capital": f("河内", "Hanoi", "Hanoi", undefined, "2026-11-30", "vn_tourism"),
+  "VN:culture:language": f("越南语", "Vietnamese", "Bahasa Vietnam", undefined, "2026-11-30", "vn_tourism"),
+  "SG:travel:capital": f("新加坡", "Singapore", "Singapura", undefined, "2026-11-30", "sg_tourism"),
+  "SG:culture:language": f("英语、马来语、华语、泰米尔语（均为官方语言）", "English, Malay, Mandarin and Tamil (all official)", "Inggris, Melayu, Mandarin, dan Tamil (semua resmi)", undefined, "2026-11-30", "sg_tourism"),
+  "PH:travel:capital": f("马尼拉", "Manila", "Manila", undefined, "2026-11-30", "ph_tourism"),
+  "PH:culture:language": f("菲律宾语（Filipino）、英语", "Filipino and English", "Filipino dan Inggris", undefined, "2026-11-30", "ph_tourism"),
+  "BN:travel:capital": f("斯里巴加湾市", "Bandar Seri Begawan", "Bandar Seri Begawan", undefined, "2026-11-30", "bn_tourism"),
+  "BN:culture:language": f("马来语", "Malay", "Bahasa Melayu", undefined, "2026-11-30", "bn_tourism"),
+  "KH:travel:capital": f("金边", "Phnom Penh", "Phnom Penh", undefined, "2026-11-30", "kh_tourism"),
+  "KH:culture:language": f("高棉语（Khmer）", "Khmer", "Bahasa Khmer", undefined, "2026-11-30", "kh_tourism"),
+  "LA:travel:capital": f("万象", "Vientiane", "Vientiane", undefined, "2026-11-30", "la_tourism"),
+  "LA:culture:language": f("老挝语（Lao）", "Lao", "Bahasa Lao", undefined, "2026-11-30", "la_tourism"),
+  "MM:travel:capital": f("内比都", "Naypyidaw", "Naypyidaw", undefined, "2026-11-30", "mm_tourism"),
+  "MM:culture:language": f("缅甸语（Burmese）", "Burmese", "Bahasa Burma", undefined, "2026-11-30", "mm_tourism"),
 };
 
 export function getFact(

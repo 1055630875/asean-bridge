@@ -82,10 +82,14 @@ const COPY = {
         `代表节庆是 ${v}。日期每年会变，出发前再核对一次官方日历。`,
       "culture.greeting": (v) =>
         `问候语是 ${v}。先说这一句，再谈别的。`,
+      "culture.language": (v) =>
+        `主要语言是 ${v}。旅游区英语通常够用，离开主街备好翻译。`,
       "culture.dress": (v) =>
         `着装与禁忌：${v}。带一条围巾或长裤，进宗教场所时最实用。`,
       "travel.currency": (v) =>
         `货币是 ${v}。小额现金和电子支付都准备一点，路边摊不一定收卡。`,
+      "travel.capital": (v) =>
+        `首都是 ${v}。先记住它，订机票、办签证和填入境卡都会用到。`,
       "travel.english": (v) =>
         `英语普及度 ${v}。旅游区够用，离开主街就备好翻译和地址截图。`,
       "travel.tipping": (v) =>
@@ -148,10 +152,14 @@ const COPY = {
         `The signature festival is ${v}. Dates move each year, so verify the official calendar before booking.`,
       "culture.greeting": (v) =>
         `The greeting is ${v}. Say it first, then continue.`,
+      "culture.language": (v) =>
+        `The main language is ${v}. English usually works in tourist areas; keep translation for elsewhere.`,
       "culture.dress": (v) =>
         `Dress and taboos: ${v}. Carry a scarf or long trousers for religious sites.`,
       "travel.currency": (v) =>
         `The currency is ${v}. Keep some cash and a card, since street stalls may not accept cards.`,
+      "travel.capital": (v) =>
+        `The capital is ${v}. Remember it for flights, visas and arrival forms.`,
       "travel.english": (v) =>
         `English coverage is ${v}. Fine in tourist areas, so keep translation and address screenshots outside them.`,
       "travel.tipping": (v) =>
@@ -214,10 +222,14 @@ const COPY = {
         `Festival utamanya ${v}. Tanggalnya berubah tiap tahun, jadi cek kalender resmi sebelum memesan.`,
       "culture.greeting": (v) =>
         `Sapaanannya ${v}. Ucapkan dulu, baru lanjut.`,
+      "culture.language": (v) =>
+        `Bahasa utamanya ${v}. Bahasa Inggris biasanya cukup di area wisata; siapkan terjemahan untuk area lain.`,
       "culture.dress": (v) =>
         `Pakaian dan pantangan: ${v}. Bawa selendang atau celana panjang untuk tempat ibadah.`,
       "travel.currency": (v) =>
         `Mata uangnya ${v}. Siapkan uang tunai kecil dan kartu, karena lapak jalanan belum tentu menerima kartu.`,
+      "travel.capital": (v) =>
+        `Ibu kotanya ${v}. Ingat untuk penerbangan, visa, dan formulir kedatangan.`,
       "travel.english": (v) =>
         `Penggunaan bahasa Inggris ${v}. Cukup di area wisata, jadi simpan terjemahan dan tangkapan alamat untuk area lain.`,
       "travel.tipping": (v) =>

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:39:55.514Z",
+  "generatedAt": "2026-11-30T14:27:38.206Z",
   "countries": [
     {
       "code": "ID",
@@ -231,9 +231,9 @@
         "id": "Kuliner"
       },
       "blurb": {
-        "zh": "代表菜、辣度、主食",
-        "en": "Signature dishes, heat, staples",
-        "id": "Hidangan khas, pedas, makanan pokok"
+        "zh": "代表菜、辣度、主食、早餐、甜点",
+        "en": "Signature dishes, heat, staples, breakfast, sweets",
+        "id": "Hidangan khas, pedas, makanan pokok, sarapan, manisan"
       },
       "icon": "food"
     },
@@ -259,9 +259,9 @@
         "id": "Budaya & adat"
       },
       "blurb": {
-        "zh": "信仰、礼仪、节庆",
-        "en": "Faith, etiquette, festivals",
-        "id": "Kepercayaan, etiket, festival"
+        "zh": "信仰、礼仪、节庆、语言",
+        "en": "Faith, etiquette, festivals, language",
+        "id": "Kepercayaan, etiket, festival, bahasa"
       },
       "icon": "culture"
     },
@@ -273,9 +273,9 @@
         "id": "Praktis"
       },
       "blurb": {
-        "zh": "货币、语言、小费",
-        "en": "Currency, language, tipping",
-        "id": "Mata uang, bahasa, tip"
+        "zh": "首都、货币、小费",
+        "en": "Capital, currency, tipping",
+        "id": "Ibu kota, mata uang, tip"
       },
       "icon": "travel"
     }
@@ -459,9 +459,27 @@
           "id": "Busana & pantangan"
         },
         "kind": "text"
+      },
+      {
+        "key": "language",
+        "label": {
+          "zh": "主要语言",
+          "en": "Main language",
+          "id": "Bahasa utama"
+        },
+        "kind": "text"
       }
     ],
     "travel": [
+      {
+        "key": "capital",
+        "label": {
+          "zh": "首都",
+          "en": "Capital",
+          "id": "Ibu kota"
+        },
+        "kind": "text"
+      },
       {
         "key": "currency",
         "label": {
@@ -2608,6 +2626,186 @@
         "zh": "佛教为主；部分民族/地区有清真；猪肉并非普遍。素食说 no meat / no fish sauce",
         "en": "Mostly Buddhist; halal options exist in some communities; pork is not universal. Ask for no meat or fish sauce.",
         "id": "Mayoritas Buddha; ada pilihan halal di sebagian komunitas; babi tidak universal. Minta tanpa daging atau kecap ikan."
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "mm_tourism"
+    },
+    "ID:travel:capital": {
+      "value": {
+        "zh": "雅加达",
+        "en": "Jakarta",
+        "id": "Jakarta"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "id_tourism"
+    },
+    "ID:culture:language": {
+      "value": {
+        "zh": "印尼语（Bahasa Indonesia）",
+        "en": "Indonesian (Bahasa Indonesia)",
+        "id": "Bahasa Indonesia"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "id_tourism"
+    },
+    "MY:travel:capital": {
+      "value": {
+        "zh": "吉隆坡",
+        "en": "Kuala Lumpur",
+        "id": "Kuala Lumpur"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "my_tourism"
+    },
+    "MY:culture:language": {
+      "value": {
+        "zh": "马来语（Bahasa Melayu）",
+        "en": "Malay (Bahasa Melayu)",
+        "id": "Bahasa Melayu"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "my_tourism"
+    },
+    "TH:travel:capital": {
+      "value": {
+        "zh": "曼谷",
+        "en": "Bangkok",
+        "id": "Bangkok"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "th_tourism"
+    },
+    "TH:culture:language": {
+      "value": {
+        "zh": "泰语",
+        "en": "Thai",
+        "id": "Bahasa Thailand"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "th_tourism"
+    },
+    "VN:travel:capital": {
+      "value": {
+        "zh": "河内",
+        "en": "Hanoi",
+        "id": "Hanoi"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "vn_tourism"
+    },
+    "VN:culture:language": {
+      "value": {
+        "zh": "越南语",
+        "en": "Vietnamese",
+        "id": "Bahasa Vietnam"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "vn_tourism"
+    },
+    "SG:travel:capital": {
+      "value": {
+        "zh": "新加坡",
+        "en": "Singapore",
+        "id": "Singapura"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "sg_tourism"
+    },
+    "SG:culture:language": {
+      "value": {
+        "zh": "英语、马来语、华语、泰米尔语（均为官方语言）",
+        "en": "English, Malay, Mandarin and Tamil (all official)",
+        "id": "Inggris, Melayu, Mandarin, dan Tamil (semua resmi)"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "sg_tourism"
+    },
+    "PH:travel:capital": {
+      "value": {
+        "zh": "马尼拉",
+        "en": "Manila",
+        "id": "Manila"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "ph_tourism"
+    },
+    "PH:culture:language": {
+      "value": {
+        "zh": "菲律宾语（Filipino）、英语",
+        "en": "Filipino and English",
+        "id": "Filipino dan Inggris"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "ph_tourism"
+    },
+    "BN:travel:capital": {
+      "value": {
+        "zh": "斯里巴加湾市",
+        "en": "Bandar Seri Begawan",
+        "id": "Bandar Seri Begawan"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "bn_tourism"
+    },
+    "BN:culture:language": {
+      "value": {
+        "zh": "马来语",
+        "en": "Malay",
+        "id": "Bahasa Melayu"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "bn_tourism"
+    },
+    "KH:travel:capital": {
+      "value": {
+        "zh": "金边",
+        "en": "Phnom Penh",
+        "id": "Phnom Penh"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "kh_tourism"
+    },
+    "KH:culture:language": {
+      "value": {
+        "zh": "高棉语（Khmer）",
+        "en": "Khmer",
+        "id": "Bahasa Khmer"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "kh_tourism"
+    },
+    "LA:travel:capital": {
+      "value": {
+        "zh": "万象",
+        "en": "Vientiane",
+        "id": "Vientiane"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "la_tourism"
+    },
+    "LA:culture:language": {
+      "value": {
+        "zh": "老挝语（Lao）",
+        "en": "Lao",
+        "id": "Bahasa Lao"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "la_tourism"
+    },
+    "MM:travel:capital": {
+      "value": {
+        "zh": "内比都",
+        "en": "Naypyidaw",
+        "id": "Naypyidaw"
+      },
+      "asOf": "2026-11-30",
+      "sourceId": "mm_tourism"
+    },
+    "MM:culture:language": {
+      "value": {
+        "zh": "缅甸语（Burmese）",
+        "en": "Burmese",
+        "id": "Bahasa Burma"
       },
       "asOf": "2026-11-30",
       "sourceId": "mm_tourism"

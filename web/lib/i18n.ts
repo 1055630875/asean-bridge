@@ -43,7 +43,7 @@ const zh = {
   "home.countriesKicker": "十国风物",
   "home.countriesTitle": "从雅加达到河内，各有各的脾气",
   "home.countriesSub":
-    "十国全部收录，共 230 条风物事实；菲律宾、老挝、缅甸使用可打开的第三方资料（百度百科），并在页面明确标注。",
+    "十国全部收录，共 250 条风物事实；菲律宾、老挝、缅甸使用可打开的第三方资料（百度百科），并在页面明确标注。",
   "home.howKicker": "怎么保证查得到",
   "home.howTitle": "三步，把「听说」变成「有出处」",
   "home.how1Title": "官方来源",
@@ -219,7 +219,7 @@ const en: Record<TextKey, string> = {
   "home.countriesKicker": "TEN KITCHENS",
   "home.countriesTitle": "Jakarta to Hanoi, each with its own temper",
   "home.countriesSub":
-    "All ten markets are covered with 230 facts; the Philippines, Laos and Myanmar use an open third-party reference (Baidu Baike), clearly labelled.",
+    "All ten markets are covered with 250 facts; the Philippines, Laos and Myanmar use an open third-party reference (Baidu Baike), clearly labelled.",
   "home.howKicker": "HOW WE KEEP IT TRACEABLE",
   "home.howTitle": "From hearsay to a source, in three steps",
   "home.how1Title": "Official sources",
@@ -392,7 +392,7 @@ const id: Record<TextKey, string> = {
   "home.countriesKicker": "SEPULUH DAPUR",
   "home.countriesTitle": "Dari Jakarta ke Hanoi, masing-masing punya watak",
   "home.countriesSub":
-    "Sepuluh negara terhimpun dengan 230 fakta; Filipina, Laos, dan Myanmar memakai rujukan pihak ketiga yang bisa dibuka (Baidu Baike), dengan label jelas.",
+    "Sepuluh negara terhimpun dengan 250 fakta; Filipina, Laos, dan Myanmar memakai rujukan pihak ketiga yang bisa dibuka (Baidu Baike), dengan label jelas.",
   "home.howKicker": "BAGAIMANA KAMI MENJAGA SUMBER",
   "home.howTitle": "Dari kabar ke sumber, dalam tiga langkah",
   "home.how1Title": "Sumber resmi",
